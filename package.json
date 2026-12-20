@@ -9,6 +9,7 @@
     "preview": "vite preview",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
+    "og": "node scripts/og-image.mjs",
     "simulate": "vite-node scripts/simulate.ts",
     "db:migrate": "node scripts/migrate.mjs"
   },

@@ -23,6 +23,18 @@
   path = "/r/*"
   function = "meta"
 
+# Resultados pessoais não devem aparecer em buscadores. noindex (e não Disallow no robots.txt)
+# para que WhatsApp/Facebook/X ainda consigam ler as metatags e montar a prévia do link.
+[[headers]]
+  for = "/r/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
+[[headers]]
+  for = "/results"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
 # --- Segurança ---
 # CSP rígida: somente 'self' (+ Stripe, reservado para a Fase 3).
 # style-src 'unsafe-inline' é necessário porque as barras usam estilos inline (largura/cor).

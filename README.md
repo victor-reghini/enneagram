@@ -13,6 +13,7 @@ npm run dev        # http://localhost:5173 (inclui /api/results, sem precisar do
 npm test           # 37 testes (motor, simulação de precisão, Function /api/results)
 npm run simulate   # recalcula as faixas de precisão (Monte Carlo)
 npm run db:migrate # aplica docs/neon.sql no Neon (precisa de DATABASE_URL)
+npm run og         # regenera public/og-image.png a partir de scripts/og-image.html (usa o Chrome do Mac)
 npm run typecheck
 npm run build && npm run preview
 ```
