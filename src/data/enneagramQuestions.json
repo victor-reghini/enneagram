@@ -39,7 +39,7 @@
   "axis": "T1",
   "polarity": 1,
   "tier": "medio",
-  "text": "Seguro minha raiva e ela escapa como irritação contida ou tom de correção."
+  "text": "Costumo segurar minha raiva, e ela aparece como irritação contida."
  },
  {
   "id": 7,
@@ -116,7 +116,7 @@
   "axis": "T1",
   "polarity": 1,
   "tier": "reserva",
-  "text": "Me enxergo como alguém íntegro, e essa imagem é muito importante para mim."
+  "text": "Preciso sentir que estou agindo de forma íntegra, mesmo quando ninguém está vendo."
  },
  {
   "id": 18,
@@ -172,7 +172,7 @@
   "axis": "T2",
   "polarity": -1,
   "tier": "medio",
-  "text": "Passo dias sem ajudar ninguém, cuidando só das minhas coisas, e isso me deixa tranquilo."
+  "text": "Ficar dias sem ajudar ninguém não me incomoda."
  },
  {
   "id": 26,
@@ -305,7 +305,7 @@
   "axis": "T3",
   "polarity": 1,
   "tier": "medio",
-  "text": "Fico inquieto quando não estou fazendo algo produtivo."
+  "text": "Quando não estou avançando em algo concreto, sinto que estou perdendo tempo."
  },
  {
   "id": 45,
@@ -326,7 +326,7 @@
   "axis": "T3",
   "polarity": 1,
   "tier": "completo",
-  "text": "Evito me demorar em sentimentos difíceis; prefiro agir e seguir em frente."
+  "text": "Diante de um sentimento difícil, deixo para depois e foco no que preciso entregar."
  },
  {
   "id": 48,
@@ -452,7 +452,7 @@
   "axis": "T4",
   "polarity": -1,
   "tier": "medio",
-  "text": "Raramente me comparo com os outros; pouco me importa o que lhes falta ou sobra."
+  "text": "Raramente me comparo com outras pessoas."
  },
  {
   "id": 66,
@@ -522,7 +522,7 @@
   "axis": "T4",
   "polarity": -1,
   "tier": "reserva",
-  "text": "Meu humor é estável e raramente me afeta de forma profunda."
+  "text": "Meu humor é estável, sem grandes altos e baixos."
  },
  {
   "id": 76,
@@ -557,7 +557,7 @@
   "axis": "T4",
   "polarity": -1,
   "tier": "reserva",
-  "text": "Não me vejo como alguém dramático ou intenso em nenhuma situação."
+  "text": "Não me considero uma pessoa intensa."
  },
  {
   "id": 81,
@@ -697,7 +697,7 @@
   "axis": "T5",
   "polarity": -1,
   "tier": "reserva",
-  "text": "Divido toda a minha agenda e o meu espaço com os outros sem me incomodar."
+  "text": "Divido minha agenda e meu espaço com os outros sem me incomodar."
  },
  {
   "id": 101,
@@ -725,7 +725,7 @@
   "axis": "T6",
   "polarity": 1,
   "tier": "medio",
-  "text": "Antes de decisões importantes sinto ansiedade e peço a opinião de outras pessoas."
+  "text": "Antes de decisões importantes, busco a opinião de pessoas em quem confio."
  },
  {
   "id": 105,
@@ -795,7 +795,7 @@
   "axis": "T6",
   "polarity": 1,
   "tier": "reserva",
-  "text": "Gosto de saber quais são as regras e o que esperam de mim."
+  "text": "Fico mais à vontade quando sei exatamente o que esperam de mim e com quem posso contar."
  },
  {
   "id": 115,
@@ -830,7 +830,7 @@
   "axis": "T6",
   "polarity": 1,
   "tier": "reserva",
-  "text": "Prefiro grupos e causas com os quais me identifico e nos quais posso confiar."
+  "text": "Prefiro fazer parte de grupos e causas nos quais posso confiar."
  },
  {
   "id": 120,
@@ -900,7 +900,7 @@
   "axis": "T7",
   "polarity": 1,
   "tier": "completo",
-  "text": "Sou animado e divertido e gosto de contagiar o ambiente."
+  "text": "Gosto de contagiar o ambiente com animação e bom humor."
  },
  {
   "id": 130,
@@ -956,7 +956,7 @@
   "axis": "T7",
   "polarity": 1,
   "tier": "reserva",
-  "text": "Gosto de planejar com antecedência viagens, festas e aventuras."
+  "text": "Gosto de ter uma viagem, festa ou aventura por vir para me empolgar."
  },
  {
   "id": 138,
@@ -1005,7 +1005,7 @@
   "axis": "T8",
   "polarity": 1,
   "tier": "medio",
-  "text": "Não gosto de depender dos outros, e mostrar vulnerabilidade me desconforta."
+  "text": "Não gosto de depender dos outros."
  },
  {
   "id": 145,
@@ -1152,7 +1152,7 @@
   "axis": "T9",
   "polarity": -1,
   "tier": "medio",
-  "text": "Sei com clareza o que quero e digo sem rodeios."
+  "text": "Sei com clareza o que eu quero, mesmo quando os outros querem algo diferente."
  },
  {
   "id": 166,
@@ -1229,21 +1229,21 @@
   "axis": "T9",
   "polarity": 1,
   "tier": "reserva",
-  "text": "As pessoas me veem como alguém tranquilo e acolhedor."
+  "text": "As pessoas me descrevem como alguém sereno e de convivência fácil."
  },
  {
   "id": 177,
   "axis": "T9",
   "polarity": 1,
   "tier": "reserva",
-  "text": "Costumo minimizar a importância das minhas próprias prioridades."
+  "text": "Fico tão confortável seguindo a corrente que esqueço de definir o que eu quero para mim."
  },
  {
   "id": 178,
   "axis": "T9",
   "polarity": 1,
   "tier": "reserva",
-  "text": "Tenho dificuldade de começar, mas depois que começo avanço com constância."
+  "text": "Levo tempo para entrar em ação, mesmo no que é importante para mim."
  },
  {
   "id": 179,
@@ -1292,7 +1292,7 @@
   "axis": "SP",
   "polarity": -1,
   "tier": "medio",
-  "text": "Posso ignorar comida, sono e conforto por muito tempo sem que isso me afete."
+  "text": "Faz pouca diferença para mim dormir mal, comer mal ou passar frio."
  },
  {
   "id": 186,
@@ -1432,7 +1432,7 @@
   "axis": "SO",
   "polarity": -1,
   "tier": "medio",
-  "text": "Evito grupos e prefiro não pertencer a nada nem depender de ninguém."
+  "text": "Prefiro não pertencer a grupos nem a comunidades."
  },
  {
   "id": 206,
@@ -1502,7 +1502,7 @@
   "axis": "SO",
   "polarity": -1,
   "tier": "reserva",
-  "text": "Prefiro passar o tempo sozinho a conviver em grupo, e isso nunca me incomoda."
+  "text": "Prefiro passar o tempo sozinho a conviver em grupo."
  },
  {
   "id": 216,
@@ -1544,7 +1544,7 @@
   "axis": "SX",
   "polarity": 1,
   "tier": "rapido",
-  "text": "Busco intensidade e conexão profunda com poucas pessoas, em vez de contato amplo."
+  "text": "Busco conexões intensas e profundas nas minhas relações."
  },
  {
   "id": 222,
@@ -1565,14 +1565,14 @@
   "axis": "SX",
   "polarity": 1,
   "tier": "medio",
-  "text": "Quando algo me interessa, me dedico por inteiro e meu foco se estreita naquela pessoa, tema ou causa."
+  "text": "Quando algo me fascina, meu foco se estreita e me dedico por inteiro."
  },
  {
   "id": 225,
   "axis": "SX",
   "polarity": -1,
   "tier": "medio",
-  "text": "Prefiro relações leves, sem intensidade, e raramente me envolvo a fundo."
+  "text": "Raramente me envolvo a fundo com alguém ou com algo."
  },
  {
   "id": 226,
@@ -1593,7 +1593,7 @@
   "axis": "SX",
   "polarity": 1,
   "tier": "completo",
-  "text": "Conversa superficial me incomoda; prefiro conversas intensas, a dois."
+  "text": "Prefiro conversas intensas a dois a rodas de conversa animadas."
  },
  {
   "id": 229,
@@ -1607,14 +1607,14 @@
   "axis": "SX",
   "polarity": -1,
   "tier": "completo",
-  "text": "Não me atrai intensidade; prefiro uma estabilidade morna."
+  "text": "Prefiro relações estáveis e tranquilas a relações intensas."
  },
  {
   "id": 231,
   "axis": "SX",
   "polarity": 1,
   "tier": "completo",
-  "text": "Sinto ciúme ou competição quando alguém importante para mim dá atenção a outra pessoa."
+  "text": "Sinto ciúme quando alguém importante para mim dá atenção a outra pessoa."
  },
  {
   "id": 232,
@@ -1677,6 +1677,6 @@
   "axis": "SX",
   "polarity": -1,
   "tier": "reserva",
-  "text": "Não me sinto movido por desejo ou intensidade em nenhuma relação."
+  "text": "Nas minhas relações, desejo e intensidade têm pouco peso."
  }
 ]

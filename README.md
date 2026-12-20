@@ -10,7 +10,8 @@ Stack: Vite + React 19 + TypeScript + Tailwind 3 · Netlify (Functions + Edge Fu
 ```bash
 npm install
 npm run dev        # http://localhost:5173 (inclui /api/results, sem precisar do Netlify CLI)
-npm test           # 37 testes (motor, simulação de precisão, Function /api/results)
+npm test           # 43 testes (motor, simulação, banco de questões, Function /api/results)
+npm run audit      # auditoria heurística do banco de 240 itens (ver docs/REVISAO_ITENS.md)
 npm run simulate   # recalcula as faixas de precisão (Monte Carlo)
 npm run db:migrate # aplica docs/neon.sql no Neon (precisa de DATABASE_URL)
 npm run og         # regenera public/og-image.png a partir de scripts/og-image.html (usa o Chrome do Mac)
@@ -31,7 +32,7 @@ Para testar o celular na mesma rede: `npm run dev -- --host`.
 
 ### Motor psicométrico (`src/lib/psychometrics.ts`)
 - 12 eixos independentes: `T1…T9` + `SP, SO, SX`. Likert de 5 pontos (-2…+2) → 0–100% por eixo.
-- Itens invertidos (4 de cada 20 por eixo) controlam a tendência a concordar com tudo.
+- Itens invertidos (4 de cada 20 por eixo) controlam a tendência a concordar com tudo. **Atenção:** a modalidade Rápida não tem nenhum invertido (ver `docs/REVISAO_ITENS.md`).
 - **Tipo principal** = maior pontuação · **Asa** = maior vizinho no anel módulo 9 (empate → sem asa) ·
   **Tri-tipo** = maior de cada centro, ordenado · **Instinto cego** = menor instinto · Badge `4w5 SX/SP`.
 - Perfil é marcado como **pouco nítido** quando 1º e 2º tipos ficam a < 5 pontos.
@@ -83,7 +84,7 @@ contra a realidade. `src/lib/__tests__/simulation.test.ts` falha se a UI divergi
 Os ~70/88/98% do spec original não se sustentaram. Validar de verdade exige coleta com pessoas e um critério externo.
 
 ## Limites conhecidos
-- O banco de questões é original (não reproduz o RHETI, que é protegido); ainda precisa de revisão por alguém da área.
+- O banco de questões é original (não reproduz o RHETI, que é protegido). Passou por revisão editorial assistida por IA (`docs/REVISAO_ITENS.md`), **não** por um especialista: isso ainda é necessário.
 - A Function `results.ts` foi testada com driver simulado; a Edge Function `meta.ts` e o banco real ainda não foram exercitados.
 - CSP/HSTS do `netlify.toml` só podem ser confirmados em deploy.
 - `Salvar PDF` usa a impressão do navegador (Salvar como PDF) com estilo de impressão claro.

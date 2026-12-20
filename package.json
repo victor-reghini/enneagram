@@ -10,6 +10,7 @@
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "og": "node scripts/og-image.mjs",
+    "audit": "vite-node scripts/audit-questions.ts",
     "simulate": "vite-node scripts/simulate.ts",
     "db:migrate": "node scripts/migrate.mjs"
   },
