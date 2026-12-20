@@ -1,0 +1,88 @@
+# Enneagram Axes
+
+Mapeamento multidimensional dos 9 tipos do Eneagrama e das 3 variantes instintivas (SP, SO, SX) em **12 eixos simultâneos**.
+Especificação original: [`ENNEAGRAM_AXIS_PRO.md`](./ENNEAGRAM_AXIS_PRO.md). Acompanhamento: [`docs/PROJECT.md`](./docs/PROJECT.md).
+
+Stack: Vite + React 19 + TypeScript + Tailwind 3 · Netlify (Functions + Edge Functions) · Neon (Postgres) · Zod · Vitest.
+
+## Rodar localmente
+
+```bash
+npm install
+npm run dev        # http://localhost:5173 (inclui /api/results, sem precisar do Netlify CLI)
+npm test           # 37 testes (motor, simulação de precisão, Function /api/results)
+npm run simulate   # recalcula as faixas de precisão (Monte Carlo)
+npm run db:migrate # aplica docs/neon.sql no Neon (precisa de DATABASE_URL)
+npm run typecheck
+npm run build && npm run preview
+```
+
+Nenhuma variável de ambiente é necessária. Sem elas o app roda 100% no navegador (Fase 1).
+Para testar o celular na mesma rede: `npm run dev -- --host`.
+
+## Como funciona
+
+| Fase | O que faz | Estado |
+| --- | --- | --- |
+| 1 · Client-first | `localStorage`, resultado no hash da URL (`/results#data=…`), cartões Canvas (9:16 e 1:1), PDF pelo navegador, relatório avançado em modo demo | ✅ |
+| 2 · Banco | `POST/GET /api/results` (Netlify Function → Neon), link curto `/r/{id}`, comparação por ID ou por 2 hashes, metatags dinâmicas (Edge Function) | ✅ código pronto e testado com driver simulado · ⏳ falta validar contra um banco Neon real |
+| 3 · Stripe | Checkout + webhook | ⛔ fora do escopo por enquanto — ponto de encaixe em `src/lib/premium.ts` |
+
+### Motor psicométrico (`src/lib/psychometrics.ts`)
+- 12 eixos independentes: `T1…T9` + `SP, SO, SX`. Likert de 5 pontos (-2…+2) → 0–100% por eixo.
+- Itens invertidos (4 de cada 20 por eixo) controlam a tendência a concordar com tudo.
+- **Tipo principal** = maior pontuação · **Asa** = maior vizinho no anel módulo 9 (empate → sem asa) ·
+  **Tri-tipo** = maior de cada centro, ordenado · **Instinto cego** = menor instinto · Badge `4w5 SX/SP`.
+- Perfil é marcado como **pouco nítido** quando 1º e 2º tipos ficam a < 5 pontos.
+- **Refinamento adaptativo** (`/quiz?refine=1`): depois de um resultado, perguntas extras (itens `reserva`) só dos 3 tipos
+  mais prováveis e dos vizinhos do tipo principal. Gera um **novo** resultado (novo id; o link já compartilhado nunca é sobrescrito).
+- Modalidades (cumulativas): Rápido 36 (3/eixo) ⊂ Médio 72 (6/eixo) ⊂ Completo 144 (12/eixo). O banco tem **240** itens
+  (`src/data/enneagramQuestions.json`); os 96 excedentes (`tier: "reserva"`) ficam para rotação/validação futura.
+
+### Segurança e integridade
+- `netlify.toml`: CSP restrita a `'self'` (+ `js.stripe.com`, reservado), `X-Frame-Options: DENY`, `nosniff`, HSTS.
+  `style-src 'unsafe-inline'` é necessário porque as barras usam largura/cor inline.
+- Zod valida o payload do quiz, o hash da URL e o corpo da função.
+- **Assinatura dos resultados** (`src/lib/validation.ts`): o hash da URL leva um SHA-256 de integridade. Isso barra edição
+  casual da URL, **mas o sal é público** — não impede quem lê o código de forjar. A garantia forte é o **HMAC no servidor**
+  (`RESULT_SIGNING_SECRET`) para resultados gravados no banco.
+
+## Fase 2 — ligar o banco (Neon, opcional)
+1. Crie um projeto no [Neon](https://neon.tech) e copie a connection string.
+2. Local: `cp .env.example .env`, preencha `DATABASE_URL` (e `RESULT_SIGNING_SECRET`, uma string longa aleatória) e rode `npm run db:migrate`.
+3. Netlify: defina as mesmas variáveis em *Site configuration → Environment variables*.
+4. O `.env` é ignorado pelo git. **Nunca** coloque connection string em docs, tarefas ou commits; ela só é lida em `netlify/functions/results.ts` e `scripts/migrate.mjs`.
+
+Sem `DATABASE_URL` a Function responde `{saved:false, reason:"database_not_configured"}` e o app cai no link por hash.
+
+## Estrutura
+```
+src/data/        axes.ts (eixos, cores, modalidades) · typeContent.ts (textos) · enneagramQuestions.json
+src/lib/         psychometrics · validation (zod + assinatura + base64) · storage · share · canvasExporter · compare · hash (SHA-256)
+src/components/  AxisBars · LikertScale · Layout
+src/pages/       Home · Quiz · Results · Compare
+netlify/         functions/results.ts (Neon) · edge-functions/meta.ts
+scripts/         simulate.ts (precisão) · migrate.mjs (banco)
+docs/            PROJECT.md · neon.sql
+.gestor.json     vínculo com o gestor de projetos (slug + id, sem segredos)
+```
+
+## Precisão (simulada, não validada com pessoas)
+`npm run simulate` gera respondentes sintéticos (ruído por item, tendência a concordar, variação de perfil) e mede quanto o
+motor recupera o perfil latente. Resultado (4000 por célula, semente fixa):
+
+| Modalidade | Tipo exato | Entre os 2 mais prováveis | Com refinamento (tipo exato) |
+| --- | --- | --- | --- |
+| Rápido (36) | ~42% | ~65% | ~59% |
+| Médio (72) | ~52% | ~74% | ~65% |
+| Completo (144) | ~62% | ~84% | ~70% |
+
+Os números dependem dos parâmetros de ruído escolhidos; são uma referência de **consistência do instrumento**, não acurácia
+contra a realidade. `src/lib/__tests__/simulation.test.ts` falha se a UI divergir da simulação em mais de 4 p.p.
+Os ~70/88/98% do spec original não se sustentaram. Validar de verdade exige coleta com pessoas e um critério externo.
+
+## Limites conhecidos
+- O banco de questões é original (não reproduz o RHETI, que é protegido); ainda precisa de revisão por alguém da área.
+- A Function `results.ts` foi testada com driver simulado; a Edge Function `meta.ts` e o banco real ainda não foram exercitados.
+- CSP/HSTS do `netlify.toml` só podem ser confirmados em deploy.
+- `Salvar PDF` usa a impressão do navegador (Salvar como PDF) com estilo de impressão claro.

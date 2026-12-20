@@ -1,0 +1,1682 @@
+[
+ {
+  "id": 1,
+  "axis": "T1",
+  "polarity": 1,
+  "tier": "rapido",
+  "text": "Percebo erros e detalhes fora do lugar mesmo quando ninguém mais parece notar."
+ },
+ {
+  "id": 2,
+  "axis": "T1",
+  "polarity": 1,
+  "tier": "rapido",
+  "text": "Tenho uma voz interna crítica que cobra que eu faça tudo do jeito certo."
+ },
+ {
+  "id": 3,
+  "axis": "T1",
+  "polarity": 1,
+  "tier": "rapido",
+  "text": "Me incomoda entregar algo que poderia estar melhor."
+ },
+ {
+  "id": 4,
+  "axis": "T1",
+  "polarity": 1,
+  "tier": "medio",
+  "text": "Tenho padrões éticos elevados e me irrita quando as pessoas “dão um jeitinho”."
+ },
+ {
+  "id": 5,
+  "axis": "T1",
+  "polarity": -1,
+  "tier": "medio",
+  "text": "Aceito sem culpa um trabalho “mais ou menos” quando o prazo aperta."
+ },
+ {
+  "id": 6,
+  "axis": "T1",
+  "polarity": 1,
+  "tier": "medio",
+  "text": "Seguro minha raiva e ela escapa como irritação contida ou tom de correção."
+ },
+ {
+  "id": 7,
+  "axis": "T1",
+  "polarity": 1,
+  "tier": "completo",
+  "text": "Tenho dificuldade de relaxar antes de cumprir todas as minhas obrigações."
+ },
+ {
+  "id": 8,
+  "axis": "T1",
+  "polarity": 1,
+  "tier": "completo",
+  "text": "Sinto que é minha responsabilidade melhorar o que está errado ao meu redor."
+ },
+ {
+  "id": 9,
+  "axis": "T1",
+  "polarity": 1,
+  "tier": "completo",
+  "text": "Fura-fila, regra quebrada e combinado não cumprido me tiram do sério."
+ },
+ {
+  "id": 10,
+  "axis": "T1",
+  "polarity": -1,
+  "tier": "completo",
+  "text": "Raramente me cobro por erros pequenos; deixo passar com leveza."
+ },
+ {
+  "id": 11,
+  "axis": "T1",
+  "polarity": 1,
+  "tier": "completo",
+  "text": "Só me sinto em paz com uma decisão quando ela me parece justa e correta."
+ },
+ {
+  "id": 12,
+  "axis": "T1",
+  "polarity": 1,
+  "tier": "completo",
+  "text": "Uso listas, rotinas e checagens para garantir que nada saia do padrão."
+ },
+ {
+  "id": 13,
+  "axis": "T1",
+  "polarity": 1,
+  "tier": "reserva",
+  "text": "Sinto ressentimento quando percebo que me esforço mais que os outros para fazer o certo."
+ },
+ {
+  "id": 14,
+  "axis": "T1",
+  "polarity": 1,
+  "tier": "reserva",
+  "text": "Tenho vontade de corrigir a forma como as pessoas fazem as coisas."
+ },
+ {
+  "id": 15,
+  "axis": "T1",
+  "polarity": -1,
+  "tier": "reserva",
+  "text": "Prefiro improvisar a seguir um método, mesmo que o resultado saia menos preciso."
+ },
+ {
+  "id": 16,
+  "axis": "T1",
+  "polarity": 1,
+  "tier": "reserva",
+  "text": "Quando erro, demoro muito para me perdoar."
+ },
+ {
+  "id": 17,
+  "axis": "T1",
+  "polarity": 1,
+  "tier": "reserva",
+  "text": "Me enxergo como alguém íntegro, e essa imagem é muito importante para mim."
+ },
+ {
+  "id": 18,
+  "axis": "T1",
+  "polarity": 1,
+  "tier": "reserva",
+  "text": "Tenho dificuldade de me divertir sem culpa quando ainda há coisas por fazer."
+ },
+ {
+  "id": 19,
+  "axis": "T1",
+  "polarity": 1,
+  "tier": "reserva",
+  "text": "Acho que o mundo seria melhor se as pessoas fossem mais disciplinadas e responsáveis."
+ },
+ {
+  "id": 20,
+  "axis": "T1",
+  "polarity": -1,
+  "tier": "reserva",
+  "text": "Não me importo muito com o certo e o errado nos detalhes do dia a dia."
+ },
+ {
+  "id": 21,
+  "axis": "T2",
+  "polarity": 1,
+  "tier": "rapido",
+  "text": "Percebo com facilidade do que as pessoas ao meu redor precisam, muitas vezes antes de pedirem."
+ },
+ {
+  "id": 22,
+  "axis": "T2",
+  "polarity": 1,
+  "tier": "rapido",
+  "text": "Me sinto bem comigo quando estou sendo útil para alguém."
+ },
+ {
+  "id": 23,
+  "axis": "T2",
+  "polarity": 1,
+  "tier": "rapido",
+  "text": "Tenho dificuldade de dizer não quando alguém me pede ajuda."
+ },
+ {
+  "id": 24,
+  "axis": "T2",
+  "polarity": 1,
+  "tier": "medio",
+  "text": "Me magoa quando minha ajuda passa despercebida ou não é reconhecida."
+ },
+ {
+  "id": 25,
+  "axis": "T2",
+  "polarity": -1,
+  "tier": "medio",
+  "text": "Passo dias sem ajudar ninguém, cuidando só das minhas coisas, e isso me deixa tranquilo."
+ },
+ {
+  "id": 26,
+  "axis": "T2",
+  "polarity": 1,
+  "tier": "medio",
+  "text": "Adapto meu jeito à pessoa com quem estou para ser querido por ela."
+ },
+ {
+  "id": 27,
+  "axis": "T2",
+  "polarity": 1,
+  "tier": "completo",
+  "text": "Falo com mais facilidade das necessidades dos outros do que das minhas."
+ },
+ {
+  "id": 28,
+  "axis": "T2",
+  "polarity": 1,
+  "tier": "completo",
+  "text": "Gosto de ser a pessoa de quem todos se lembram quando precisam de apoio."
+ },
+ {
+  "id": 29,
+  "axis": "T2",
+  "polarity": 1,
+  "tier": "completo",
+  "text": "Já dei mais do que podia e depois senti que ninguém retribuiu à altura."
+ },
+ {
+  "id": 30,
+  "axis": "T2",
+  "polarity": -1,
+  "tier": "completo",
+  "text": "Não me importo muito se as pessoas gostam de mim ou não."
+ },
+ {
+  "id": 31,
+  "axis": "T2",
+  "polarity": 1,
+  "tier": "completo",
+  "text": "Demonstro afeto com gestos: favores, presentes, mensagens, tempo."
+ },
+ {
+  "id": 32,
+  "axis": "T2",
+  "polarity": 1,
+  "tier": "completo",
+  "text": "Sinto que me tornar indispensável para alguém garante o carinho dessa pessoa."
+ },
+ {
+  "id": 33,
+  "axis": "T2",
+  "polarity": 1,
+  "tier": "reserva",
+  "text": "Me aproximo rápido de quem está passando por um momento difícil."
+ },
+ {
+  "id": 34,
+  "axis": "T2",
+  "polarity": 1,
+  "tier": "reserva",
+  "text": "Sob pressão, posso cobrar com intensidade o retorno de tudo o que fiz pelos outros."
+ },
+ {
+  "id": 35,
+  "axis": "T2",
+  "polarity": -1,
+  "tier": "reserva",
+  "text": "Prefiro que cada um resolva seus próprios problemas, sem eu me envolver."
+ },
+ {
+  "id": 36,
+  "axis": "T2",
+  "polarity": 1,
+  "tier": "reserva",
+  "text": "Elogios e agradecimentos me dão muita energia."
+ },
+ {
+  "id": 37,
+  "axis": "T2",
+  "polarity": 1,
+  "tier": "reserva",
+  "text": "Costumo deixar minhas próprias necessidades para depois."
+ },
+ {
+  "id": 38,
+  "axis": "T2",
+  "polarity": 1,
+  "tier": "reserva",
+  "text": "Acredito que o amor se prova pelo quanto a pessoa se doa."
+ },
+ {
+  "id": 39,
+  "axis": "T2",
+  "polarity": 1,
+  "tier": "reserva",
+  "text": "Meu jeito com os outros costuma ser caloroso e acolhedor, mesmo com quem acabei de conhecer."
+ },
+ {
+  "id": 40,
+  "axis": "T2",
+  "polarity": -1,
+  "tier": "reserva",
+  "text": "Peço favores com mais naturalidade do que ofereço ajuda."
+ },
+ {
+  "id": 41,
+  "axis": "T3",
+  "polarity": 1,
+  "tier": "rapido",
+  "text": "Gosto de metas claras e de ver meu progresso medido em resultados."
+ },
+ {
+  "id": 42,
+  "axis": "T3",
+  "polarity": 1,
+  "tier": "rapido",
+  "text": "A imagem de competência e sucesso que transmito é muito importante para mim."
+ },
+ {
+  "id": 43,
+  "axis": "T3",
+  "polarity": 1,
+  "tier": "rapido",
+  "text": "Me adapto ao ambiente e à plateia para causar a melhor impressão possível."
+ },
+ {
+  "id": 44,
+  "axis": "T3",
+  "polarity": 1,
+  "tier": "medio",
+  "text": "Fico inquieto quando não estou fazendo algo produtivo."
+ },
+ {
+  "id": 45,
+  "axis": "T3",
+  "polarity": -1,
+  "tier": "medio",
+  "text": "Pouco me importa o que as pessoas pensam das minhas conquistas."
+ },
+ {
+  "id": 46,
+  "axis": "T3",
+  "polarity": 1,
+  "tier": "medio",
+  "text": "Tenho facilidade para motivar pessoas em torno de um objetivo."
+ },
+ {
+  "id": 47,
+  "axis": "T3",
+  "polarity": 1,
+  "tier": "completo",
+  "text": "Evito me demorar em sentimentos difíceis; prefiro agir e seguir em frente."
+ },
+ {
+  "id": 48,
+  "axis": "T3",
+  "polarity": 1,
+  "tier": "completo",
+  "text": "Comparo meu desempenho com o dos outros, mesmo sem querer."
+ },
+ {
+  "id": 49,
+  "axis": "T3",
+  "polarity": 1,
+  "tier": "completo",
+  "text": "Fracassar em público é uma das situações que mais me incomodam."
+ },
+ {
+  "id": 50,
+  "axis": "T3",
+  "polarity": -1,
+  "tier": "completo",
+  "text": "Prefiro processos lentos e sem metas a ter resultados para mostrar."
+ },
+ {
+  "id": 51,
+  "axis": "T3",
+  "polarity": 1,
+  "tier": "completo",
+  "text": "Já confundi o que sinto de verdade com o que esperavam de mim em certas situações."
+ },
+ {
+  "id": 52,
+  "axis": "T3",
+  "polarity": 1,
+  "tier": "completo",
+  "text": "Penso em formas mais eficientes de fazer quase tudo."
+ },
+ {
+  "id": 53,
+  "axis": "T3",
+  "polarity": 1,
+  "tier": "reserva",
+  "text": "Sinto orgulho quando sou reconhecido por aquilo que entrego."
+ },
+ {
+  "id": 54,
+  "axis": "T3",
+  "polarity": 1,
+  "tier": "reserva",
+  "text": "Quando algo dá errado, minha reação é buscar logo uma saída e retomar o rumo."
+ },
+ {
+  "id": 55,
+  "axis": "T3",
+  "polarity": -1,
+  "tier": "reserva",
+  "text": "Fico satisfeito mesmo quando ninguém fica sabendo do que eu fiz."
+ },
+ {
+  "id": 56,
+  "axis": "T3",
+  "polarity": 1,
+  "tier": "reserva",
+  "text": "Costumo tocar muitos projetos ao mesmo tempo para avançar na carreira ou na vida."
+ },
+ {
+  "id": 57,
+  "axis": "T3",
+  "polarity": 1,
+  "tier": "reserva",
+  "text": "Sei “vender” ideias, inclusive eu mesmo e meus projetos."
+ },
+ {
+  "id": 58,
+  "axis": "T3",
+  "polarity": 1,
+  "tier": "reserva",
+  "text": "Tendo a medir meu valor pelo que realizo."
+ },
+ {
+  "id": 59,
+  "axis": "T3",
+  "polarity": 1,
+  "tier": "reserva",
+  "text": "Cuido da aparência e da apresentação porque isso abre portas."
+ },
+ {
+  "id": 60,
+  "axis": "T3",
+  "polarity": -1,
+  "tier": "reserva",
+  "text": "Não ligo para status, títulos ou cargos."
+ },
+ {
+  "id": 61,
+  "axis": "T4",
+  "polarity": 1,
+  "tier": "rapido",
+  "text": "Sinto que sou diferente das outras pessoas de um jeito que poucos entendem."
+ },
+ {
+  "id": 62,
+  "axis": "T4",
+  "polarity": 1,
+  "tier": "rapido",
+  "text": "Convivo com a sensação de que falta algo essencial na minha vida."
+ },
+ {
+  "id": 63,
+  "axis": "T4",
+  "polarity": 1,
+  "tier": "rapido",
+  "text": "Emoções intensas, inclusive as tristes, me parecem mais verdadeiras que a leveza."
+ },
+ {
+  "id": 64,
+  "axis": "T4",
+  "polarity": 1,
+  "tier": "medio",
+  "text": "Busco autenticidade e me afasto do que parece superficial ou genérico."
+ },
+ {
+  "id": 65,
+  "axis": "T4",
+  "polarity": -1,
+  "tier": "medio",
+  "text": "Raramente me comparo com os outros; pouco me importa o que lhes falta ou sobra."
+ },
+ {
+  "id": 66,
+  "axis": "T4",
+  "polarity": 1,
+  "tier": "medio",
+  "text": "Sinto inveja ou saudade de quem parece ter uma vida mais plena."
+ },
+ {
+  "id": 67,
+  "axis": "T4",
+  "polarity": 1,
+  "tier": "completo",
+  "text": "A melancolia tem um lado bonito para mim, e às vezes me apego a ela."
+ },
+ {
+  "id": 68,
+  "axis": "T4",
+  "polarity": 1,
+  "tier": "completo",
+  "text": "Críticas e rejeições ficam comigo por muito tempo."
+ },
+ {
+  "id": 69,
+  "axis": "T4",
+  "polarity": 1,
+  "tier": "completo",
+  "text": "Gosto de expressar quem sou por meio de criação, estilo ou arte."
+ },
+ {
+  "id": 70,
+  "axis": "T4",
+  "polarity": -1,
+  "tier": "completo",
+  "text": "Me sinto igual à maioria das pessoas ao meu redor."
+ },
+ {
+  "id": 71,
+  "axis": "T4",
+  "polarity": 1,
+  "tier": "completo",
+  "text": "Meu humor oscila entre extremos, com altos e baixos bem marcados."
+ },
+ {
+  "id": 72,
+  "axis": "T4",
+  "polarity": 1,
+  "tier": "completo",
+  "text": "Valorizo mais o significado e a profundidade do que a praticidade."
+ },
+ {
+  "id": 73,
+  "axis": "T4",
+  "polarity": 1,
+  "tier": "reserva",
+  "text": "Já me afastei de alguém por sentir que não seria compreendido."
+ },
+ {
+  "id": 74,
+  "axis": "T4",
+  "polarity": 1,
+  "tier": "reserva",
+  "text": "Acho que meu passado e minhas dores definem muito quem eu sou."
+ },
+ {
+  "id": 75,
+  "axis": "T4",
+  "polarity": -1,
+  "tier": "reserva",
+  "text": "Meu humor é estável e raramente me afeta de forma profunda."
+ },
+ {
+  "id": 76,
+  "axis": "T4",
+  "polarity": 1,
+  "tier": "reserva",
+  "text": "Reajo mal ao que soa comum, previsível ou “de manual”."
+ },
+ {
+  "id": 77,
+  "axis": "T4",
+  "polarity": 1,
+  "tier": "reserva",
+  "text": "Me atrai o que parece inalcançável: pessoas, lugares, ideais."
+ },
+ {
+  "id": 78,
+  "axis": "T4",
+  "polarity": 1,
+  "tier": "reserva",
+  "text": "Tenho dificuldade de valorizar o que já tenho e olho para o que está faltando."
+ },
+ {
+  "id": 79,
+  "axis": "T4",
+  "polarity": 1,
+  "tier": "reserva",
+  "text": "Prefiro ser compreendido a fundo por poucos a ser aceito na superfície por muitos."
+ },
+ {
+  "id": 80,
+  "axis": "T4",
+  "polarity": -1,
+  "tier": "reserva",
+  "text": "Não me vejo como alguém dramático ou intenso em nenhuma situação."
+ },
+ {
+  "id": 81,
+  "axis": "T5",
+  "polarity": 1,
+  "tier": "rapido",
+  "text": "Preciso de bastante tempo sozinho para recarregar a energia."
+ },
+ {
+  "id": 82,
+  "axis": "T5",
+  "polarity": 1,
+  "tier": "rapido",
+  "text": "Prefiro entender um assunto a fundo antes de me posicionar sobre ele."
+ },
+ {
+  "id": 83,
+  "axis": "T5",
+  "polarity": 1,
+  "tier": "rapido",
+  "text": "Me sinto mais seguro quando tenho informação e conhecimento sobre o que está acontecendo."
+ },
+ {
+  "id": 84,
+  "axis": "T5",
+  "polarity": 1,
+  "tier": "medio",
+  "text": "Em grupos, observo mais do que participo."
+ },
+ {
+  "id": 85,
+  "axis": "T5",
+  "polarity": -1,
+  "tier": "medio",
+  "text": "Compartilho pensamentos e sentimentos pessoais com facilidade, até com quem acabei de conhecer."
+ },
+ {
+  "id": 86,
+  "axis": "T5",
+  "polarity": 1,
+  "tier": "medio",
+  "text": "Guardo meu tempo e minha energia e evito compromissos que me esgotem."
+ },
+ {
+  "id": 87,
+  "axis": "T5",
+  "polarity": 1,
+  "tier": "completo",
+  "text": "Preciso me preparar muito antes de situações sociais ou exigentes."
+ },
+ {
+  "id": 88,
+  "axis": "T5",
+  "polarity": 1,
+  "tier": "completo",
+  "text": "Separo a emoção do pensamento e analiso o que sinto à distância."
+ },
+ {
+  "id": 89,
+  "axis": "T5",
+  "polarity": 1,
+  "tier": "completo",
+  "text": "Me incomoda quando alguém invade meu espaço, meu tempo ou minha privacidade."
+ },
+ {
+  "id": 90,
+  "axis": "T5",
+  "polarity": -1,
+  "tier": "completo",
+  "text": "Prefiro agir de imediato a pesquisar ou estudar antes."
+ },
+ {
+  "id": 91,
+  "axis": "T5",
+  "polarity": 1,
+  "tier": "completo",
+  "text": "Mergulho em temas de interesse por horas e esqueço do resto."
+ },
+ {
+  "id": 92,
+  "axis": "T5",
+  "polarity": 1,
+  "tier": "completo",
+  "text": "Tenho poucos vínculos próximos, e cada um deles é bem escolhido."
+ },
+ {
+  "id": 93,
+  "axis": "T5",
+  "polarity": 1,
+  "tier": "reserva",
+  "text": "Me incomoda ser cobrado por reações emocionais rápidas."
+ },
+ {
+  "id": 94,
+  "axis": "T5",
+  "polarity": 1,
+  "tier": "reserva",
+  "text": "Sinto que minhas reservas de energia são limitadas e que preciso dosá-las."
+ },
+ {
+  "id": 95,
+  "axis": "T5",
+  "polarity": -1,
+  "tier": "reserva",
+  "text": "Eventos cheios de gente me energizam, e não preciso de pausa depois."
+ },
+ {
+  "id": 96,
+  "axis": "T5",
+  "polarity": 1,
+  "tier": "reserva",
+  "text": "Prefiro ser visto como competente a ser visto como simpático."
+ },
+ {
+  "id": 97,
+  "axis": "T5",
+  "polarity": 1,
+  "tier": "reserva",
+  "text": "Sou minimalista: preciso de poucas coisas para me sentir bem."
+ },
+ {
+  "id": 98,
+  "axis": "T5",
+  "polarity": 1,
+  "tier": "reserva",
+  "text": "Já adiei decisões práticas porque quis saber mais antes."
+ },
+ {
+  "id": 99,
+  "axis": "T5",
+  "polarity": 1,
+  "tier": "reserva",
+  "text": "Organizo mentalmente o mundo em sistemas, modelos e padrões."
+ },
+ {
+  "id": 100,
+  "axis": "T5",
+  "polarity": -1,
+  "tier": "reserva",
+  "text": "Divido toda a minha agenda e o meu espaço com os outros sem me incomodar."
+ },
+ {
+  "id": 101,
+  "axis": "T6",
+  "polarity": 1,
+  "tier": "rapido",
+  "text": "Antecipo o que pode dar errado e me preparo para os piores cenários."
+ },
+ {
+  "id": 102,
+  "axis": "T6",
+  "polarity": 1,
+  "tier": "rapido",
+  "text": "Preciso confiar em alguém ou em algo (pessoa, grupo, sistema) para me sentir seguro."
+ },
+ {
+  "id": 103,
+  "axis": "T6",
+  "polarity": 1,
+  "tier": "rapido",
+  "text": "Costumo duvidar das intenções das pessoas até ter provas de que são confiáveis."
+ },
+ {
+  "id": 104,
+  "axis": "T6",
+  "polarity": 1,
+  "tier": "medio",
+  "text": "Antes de decisões importantes sinto ansiedade e peço a opinião de outras pessoas."
+ },
+ {
+  "id": 105,
+  "axis": "T6",
+  "polarity": -1,
+  "tier": "medio",
+  "text": "Raramente me preocupo com o que pode dar errado."
+ },
+ {
+  "id": 106,
+  "axis": "T6",
+  "polarity": 1,
+  "tier": "medio",
+  "text": "Sou leal a quem confia em mim e espero o mesmo em troca."
+ },
+ {
+  "id": 107,
+  "axis": "T6",
+  "polarity": 1,
+  "tier": "completo",
+  "text": "Questiono figuras de autoridade, mas também busco orientação nelas."
+ },
+ {
+  "id": 108,
+  "axis": "T6",
+  "polarity": 1,
+  "tier": "completo",
+  "text": "Alterno entre confiança e desconfiança, nos outros e em mim mesmo."
+ },
+ {
+  "id": 109,
+  "axis": "T6",
+  "polarity": 1,
+  "tier": "completo",
+  "text": "Tenho dificuldade de relaxar enquanto há incertezas no ar."
+ },
+ {
+  "id": 110,
+  "axis": "T6",
+  "polarity": -1,
+  "tier": "completo",
+  "text": "Tomo decisões importantes sem hesitação e sem dúvida."
+ },
+ {
+  "id": 111,
+  "axis": "T6",
+  "polarity": 1,
+  "tier": "completo",
+  "text": "Reparo em contradições e sinais de alerta que os outros costumam deixar passar."
+ },
+ {
+  "id": 112,
+  "axis": "T6",
+  "polarity": 1,
+  "tier": "completo",
+  "text": "Faço planos de contingência para quase tudo."
+ },
+ {
+  "id": 113,
+  "axis": "T6",
+  "polarity": 1,
+  "tier": "reserva",
+  "text": "Diante de uma ameaça, ora enfrento com coragem, ora paralisio, dependendo do dia."
+ },
+ {
+  "id": 114,
+  "axis": "T6",
+  "polarity": 1,
+  "tier": "reserva",
+  "text": "Gosto de saber quais são as regras e o que esperam de mim."
+ },
+ {
+  "id": 115,
+  "axis": "T6",
+  "polarity": -1,
+  "tier": "reserva",
+  "text": "Confio com facilidade em pessoas novas, sem checar nada."
+ },
+ {
+  "id": 116,
+  "axis": "T6",
+  "polarity": 1,
+  "tier": "reserva",
+  "text": "Já me peguei duvidando de uma decisão que acabei de tomar."
+ },
+ {
+  "id": 117,
+  "axis": "T6",
+  "polarity": 1,
+  "tier": "reserva",
+  "text": "Lealdade e compromisso são valores centrais na minha vida."
+ },
+ {
+  "id": 118,
+  "axis": "T6",
+  "polarity": 1,
+  "tier": "reserva",
+  "text": "Meu pensamento se enche de “e se...?” nos momentos de pressão."
+ },
+ {
+  "id": 119,
+  "axis": "T6",
+  "polarity": 1,
+  "tier": "reserva",
+  "text": "Prefiro grupos e causas com os quais me identifico e nos quais posso confiar."
+ },
+ {
+  "id": 120,
+  "axis": "T6",
+  "polarity": -1,
+  "tier": "reserva",
+  "text": "Não preciso de garantias para me sentir tranquilo."
+ },
+ {
+  "id": 121,
+  "axis": "T7",
+  "polarity": 1,
+  "tier": "rapido",
+  "text": "Tenho sempre vários planos, ideias e opções em mente ao mesmo tempo."
+ },
+ {
+  "id": 122,
+  "axis": "T7",
+  "polarity": 1,
+  "tier": "rapido",
+  "text": "Evito ficar muito tempo em sentimentos tristes ou desconfortáveis e busco algo mais leve."
+ },
+ {
+  "id": 123,
+  "axis": "T7",
+  "polarity": 1,
+  "tier": "rapido",
+  "text": "Me entedio fácil com rotina e repetição."
+ },
+ {
+  "id": 124,
+  "axis": "T7",
+  "polarity": 1,
+  "tier": "medio",
+  "text": "Vejo o lado bom e a oportunidade até nas situações difíceis."
+ },
+ {
+  "id": 125,
+  "axis": "T7",
+  "polarity": -1,
+  "tier": "medio",
+  "text": "Prefiro um único compromisso longo e estável a muitas possibilidades abertas."
+ },
+ {
+  "id": 126,
+  "axis": "T7",
+  "polarity": 1,
+  "tier": "medio",
+  "text": "Tenho dificuldade de dizer não a uma experiência nova e interessante."
+ },
+ {
+  "id": 127,
+  "axis": "T7",
+  "polarity": 1,
+  "tier": "completo",
+  "text": "Sinto que perder uma oportunidade é pior do que errar."
+ },
+ {
+  "id": 128,
+  "axis": "T7",
+  "polarity": 1,
+  "tier": "completo",
+  "text": "Mudo de assunto, de projeto ou de plano quando as coisas ficam pesadas."
+ },
+ {
+  "id": 129,
+  "axis": "T7",
+  "polarity": 1,
+  "tier": "completo",
+  "text": "Sou animado e divertido e gosto de contagiar o ambiente."
+ },
+ {
+  "id": 130,
+  "axis": "T7",
+  "polarity": -1,
+  "tier": "completo",
+  "text": "Fico bem parado, em silêncio, sem estímulos."
+ },
+ {
+  "id": 131,
+  "axis": "T7",
+  "polarity": 1,
+  "tier": "completo",
+  "text": "Já comecei mais projetos do que consigo terminar."
+ },
+ {
+  "id": 132,
+  "axis": "T7",
+  "polarity": 1,
+  "tier": "completo",
+  "text": "Reformulo situações dolorosas para que pareçam menos graves."
+ },
+ {
+  "id": 133,
+  "axis": "T7",
+  "polarity": 1,
+  "tier": "reserva",
+  "text": "Acredito que a vida é para ser aproveitada ao máximo, com variedade."
+ },
+ {
+  "id": 134,
+  "axis": "T7",
+  "polarity": 1,
+  "tier": "reserva",
+  "text": "Tenho dificuldade de me comprometer quando isso fecha outras portas."
+ },
+ {
+  "id": 135,
+  "axis": "T7",
+  "polarity": -1,
+  "tier": "reserva",
+  "text": "Mergulho na dor e na dificuldade sem tentar escapar delas."
+ },
+ {
+  "id": 136,
+  "axis": "T7",
+  "polarity": 1,
+  "tier": "reserva",
+  "text": "Minha mente salta rápido de uma ideia para outra."
+ },
+ {
+  "id": 137,
+  "axis": "T7",
+  "polarity": 1,
+  "tier": "reserva",
+  "text": "Gosto de planejar com antecedência viagens, festas e aventuras."
+ },
+ {
+  "id": 138,
+  "axis": "T7",
+  "polarity": 1,
+  "tier": "reserva",
+  "text": "Me sinto mal quando percebo que estou limitado ou preso."
+ },
+ {
+  "id": 139,
+  "axis": "T7",
+  "polarity": 1,
+  "tier": "reserva",
+  "text": "Conto histórias e faço piadas com facilidade, até em momentos tensos."
+ },
+ {
+  "id": 140,
+  "axis": "T7",
+  "polarity": -1,
+  "tier": "reserva",
+  "text": "Raramente tenho vontade de experimentar coisas novas."
+ },
+ {
+  "id": 141,
+  "axis": "T8",
+  "polarity": 1,
+  "tier": "rapido",
+  "text": "Diante de uma injustiça, sinto vontade de agir e proteger quem está em desvantagem."
+ },
+ {
+  "id": 142,
+  "axis": "T8",
+  "polarity": 1,
+  "tier": "rapido",
+  "text": "Prefiro assumir o controle a deixar a situação nas mãos de outros."
+ },
+ {
+  "id": 143,
+  "axis": "T8",
+  "polarity": 1,
+  "tier": "rapido",
+  "text": "Falo de forma direta e franca, mesmo quando isso incomoda."
+ },
+ {
+  "id": 144,
+  "axis": "T8",
+  "polarity": 1,
+  "tier": "medio",
+  "text": "Não gosto de depender dos outros, e mostrar vulnerabilidade me desconforta."
+ },
+ {
+  "id": 145,
+  "axis": "T8",
+  "polarity": -1,
+  "tier": "medio",
+  "text": "Evito conflitos e confrontos sempre que posso."
+ },
+ {
+  "id": 146,
+  "axis": "T8",
+  "polarity": 1,
+  "tier": "medio",
+  "text": "Tenho muita energia e intensidade, e as pessoas notam minha presença."
+ },
+ {
+  "id": 147,
+  "axis": "T8",
+  "polarity": 1,
+  "tier": "completo",
+  "text": "Testo os limites dos outros para saber se posso confiar neles."
+ },
+ {
+  "id": 148,
+  "axis": "T8",
+  "polarity": 1,
+  "tier": "completo",
+  "text": "Protejo com firmeza as pessoas que considero minhas."
+ },
+ {
+  "id": 149,
+  "axis": "T8",
+  "polarity": 1,
+  "tier": "completo",
+  "text": "Detesto sentir que alguém está me controlando ou manipulando."
+ },
+ {
+  "id": 150,
+  "axis": "T8",
+  "polarity": -1,
+  "tier": "completo",
+  "text": "Prefiro seguir as ordens de alguém a tomar a frente."
+ },
+ {
+  "id": 151,
+  "axis": "T8",
+  "polarity": 1,
+  "tier": "completo",
+  "text": "Quando estou com raiva, ela aparece de forma aberta e imediata."
+ },
+ {
+  "id": 152,
+  "axis": "T8",
+  "polarity": 1,
+  "tier": "completo",
+  "text": "Gosto de grandes desafios e de ir ao limite."
+ },
+ {
+  "id": 153,
+  "axis": "T8",
+  "polarity": 1,
+  "tier": "reserva",
+  "text": "Respeito mais quem encara de frente do que quem enrola."
+ },
+ {
+  "id": 154,
+  "axis": "T8",
+  "polarity": 1,
+  "tier": "reserva",
+  "text": "Costumo exagerar em tudo: trabalho, comida, diversão, intensidade."
+ },
+ {
+  "id": 155,
+  "axis": "T8",
+  "polarity": -1,
+  "tier": "reserva",
+  "text": "Peço desculpas e recuo rápido para manter a paz."
+ },
+ {
+  "id": 156,
+  "axis": "T8",
+  "polarity": 1,
+  "tier": "reserva",
+  "text": "Escondo minhas fragilidades porque não quero parecer fraco."
+ },
+ {
+  "id": 157,
+  "axis": "T8",
+  "polarity": 1,
+  "tier": "reserva",
+  "text": "Decido rápido e assumo as consequências."
+ },
+ {
+  "id": 158,
+  "axis": "T8",
+  "polarity": 1,
+  "tier": "reserva",
+  "text": "Me sinto à vontade liderando em momentos de crise."
+ },
+ {
+  "id": 159,
+  "axis": "T8",
+  "polarity": 1,
+  "tier": "reserva",
+  "text": "Para mim, a verdade e a lealdade valem mais que a diplomacia."
+ },
+ {
+  "id": 160,
+  "axis": "T8",
+  "polarity": -1,
+  "tier": "reserva",
+  "text": "Raramente imponho minha vontade aos outros."
+ },
+ {
+  "id": 161,
+  "axis": "T9",
+  "polarity": 1,
+  "tier": "rapido",
+  "text": "Prefiro manter a paz a entrar em conflito, mesmo que isso custe uma opinião minha."
+ },
+ {
+  "id": 162,
+  "axis": "T9",
+  "polarity": 1,
+  "tier": "rapido",
+  "text": "Muitas vezes sei o que os outros querem com mais clareza do que sei o que eu quero."
+ },
+ {
+  "id": 163,
+  "axis": "T9",
+  "polarity": 1,
+  "tier": "rapido",
+  "text": "Me acomodo em rotinas confortáveis e tenho dificuldade de sair do lugar."
+ },
+ {
+  "id": 164,
+  "axis": "T9",
+  "polarity": 1,
+  "tier": "medio",
+  "text": "Vejo todos os lados de uma discussão, e isso dificulta escolher um."
+ },
+ {
+  "id": 165,
+  "axis": "T9",
+  "polarity": -1,
+  "tier": "medio",
+  "text": "Sei com clareza o que quero e digo sem rodeios."
+ },
+ {
+  "id": 166,
+  "axis": "T9",
+  "polarity": 1,
+  "tier": "medio",
+  "text": "Adio assuntos importantes e me distraio com tarefas menores ou com conforto."
+ },
+ {
+  "id": 167,
+  "axis": "T9",
+  "polarity": 1,
+  "tier": "completo",
+  "text": "Minha raiva demora a aparecer e, quando surge, é indireta ou passiva."
+ },
+ {
+  "id": 168,
+  "axis": "T9",
+  "polarity": 1,
+  "tier": "completo",
+  "text": "Me adapto às preferências do grupo para não causar atrito."
+ },
+ {
+  "id": 169,
+  "axis": "T9",
+  "polarity": 1,
+  "tier": "completo",
+  "text": "Tenho facilidade para acalmar ambientes tensos."
+ },
+ {
+  "id": 170,
+  "axis": "T9",
+  "polarity": -1,
+  "tier": "completo",
+  "text": "Gosto de provocar debates e me opor com firmeza."
+ },
+ {
+  "id": 171,
+  "axis": "T9",
+  "polarity": 1,
+  "tier": "completo",
+  "text": "Me sinto melhor com estabilidade e previsibilidade."
+ },
+ {
+  "id": 172,
+  "axis": "T9",
+  "polarity": 1,
+  "tier": "completo",
+  "text": "Já me anulei em uma relação, deixando as decisões para a outra pessoa."
+ },
+ {
+  "id": 173,
+  "axis": "T9",
+  "polarity": 1,
+  "tier": "reserva",
+  "text": "Me distraio com TV, comida, redes ou hobbies para não encarar o que me incomoda."
+ },
+ {
+  "id": 174,
+  "axis": "T9",
+  "polarity": 1,
+  "tier": "reserva",
+  "text": "Dizer “não” ou me posicionar exige de mim um esforço enorme."
+ },
+ {
+  "id": 175,
+  "axis": "T9",
+  "polarity": -1,
+  "tier": "reserva",
+  "text": "Reajo na hora quando algo me incomoda, sem engolir."
+ },
+ {
+  "id": 176,
+  "axis": "T9",
+  "polarity": 1,
+  "tier": "reserva",
+  "text": "As pessoas me veem como alguém tranquilo e acolhedor."
+ },
+ {
+  "id": 177,
+  "axis": "T9",
+  "polarity": 1,
+  "tier": "reserva",
+  "text": "Costumo minimizar a importância das minhas próprias prioridades."
+ },
+ {
+  "id": 178,
+  "axis": "T9",
+  "polarity": 1,
+  "tier": "reserva",
+  "text": "Tenho dificuldade de começar, mas depois que começo avanço com constância."
+ },
+ {
+  "id": 179,
+  "axis": "T9",
+  "polarity": 1,
+  "tier": "reserva",
+  "text": "Concordo com os outros para evitar discussão e só depois percebo que não concordava."
+ },
+ {
+  "id": 180,
+  "axis": "T9",
+  "polarity": -1,
+  "tier": "reserva",
+  "text": "Insisto em decidir por conta própria e raramente cedo."
+ },
+ {
+  "id": 181,
+  "axis": "SP",
+  "polarity": 1,
+  "tier": "rapido",
+  "text": "Conforto físico — temperatura, sono, alimentação — mexe muito com o meu humor."
+ },
+ {
+  "id": 182,
+  "axis": "SP",
+  "polarity": 1,
+  "tier": "rapido",
+  "text": "Me preocupo com segurança financeira e com ter reservas para o futuro."
+ },
+ {
+  "id": 183,
+  "axis": "SP",
+  "polarity": 1,
+  "tier": "rapido",
+  "text": "Cuido do meu espaço (casa, local de trabalho) para que seja confortável e seguro."
+ },
+ {
+  "id": 184,
+  "axis": "SP",
+  "polarity": 1,
+  "tier": "medio",
+  "text": "Planejo com antecedência para garantir que não vai faltar o essencial."
+ },
+ {
+  "id": 185,
+  "axis": "SP",
+  "polarity": -1,
+  "tier": "medio",
+  "text": "Posso ignorar comida, sono e conforto por muito tempo sem que isso me afete."
+ },
+ {
+  "id": 186,
+  "axis": "SP",
+  "polarity": 1,
+  "tier": "medio",
+  "text": "Me incomoda quando minha rotina de saúde, comida ou descanso é interrompida."
+ },
+ {
+  "id": 187,
+  "axis": "SP",
+  "polarity": 1,
+  "tier": "completo",
+  "text": "Gosto de ter estoque, reserva e organização prática em casa."
+ },
+ {
+  "id": 188,
+  "axis": "SP",
+  "polarity": 1,
+  "tier": "completo",
+  "text": "Antes de me envolver socialmente, avalio se o ambiente é confortável e seguro."
+ },
+ {
+  "id": 189,
+  "axis": "SP",
+  "polarity": 1,
+  "tier": "completo",
+  "text": "Presto atenção ao meu corpo e aos sinais de cansaço, fome, frio ou desconforto."
+ },
+ {
+  "id": 190,
+  "axis": "SP",
+  "polarity": -1,
+  "tier": "completo",
+  "text": "Gasto sem pensar em segurança ou no amanhã."
+ },
+ {
+  "id": 191,
+  "axis": "SP",
+  "polarity": 1,
+  "tier": "completo",
+  "text": "Gosto de ter minha base — casa, rotina, hábitos — bem estabelecida."
+ },
+ {
+  "id": 192,
+  "axis": "SP",
+  "polarity": 1,
+  "tier": "completo",
+  "text": "Me preocupo no dia a dia com saúde, alimentação e bem-estar físico."
+ },
+ {
+  "id": 193,
+  "axis": "SP",
+  "polarity": 1,
+  "tier": "reserva",
+  "text": "Percebo logo quando algo está fora do lugar na minha casa ou na minha rotina."
+ },
+ {
+  "id": 194,
+  "axis": "SP",
+  "polarity": 1,
+  "tier": "reserva",
+  "text": "Dinheiro e recursos me deixam mais calmo e protegido."
+ },
+ {
+  "id": 195,
+  "axis": "SP",
+  "polarity": -1,
+  "tier": "reserva",
+  "text": "Mudo de lugar e de hábitos sem me preocupar com estabilidade."
+ },
+ {
+  "id": 196,
+  "axis": "SP",
+  "polarity": 1,
+  "tier": "reserva",
+  "text": "Antes de sair, confiro clima, trajeto e logística para ficar tranquilo."
+ },
+ {
+  "id": 197,
+  "axis": "SP",
+  "polarity": 1,
+  "tier": "reserva",
+  "text": "Dedico bastante tempo a deixar minha vida prática funcionando bem."
+ },
+ {
+  "id": 198,
+  "axis": "SP",
+  "polarity": 1,
+  "tier": "reserva",
+  "text": "Me sinto mais seguro quando a rotina e os recursos são previsíveis."
+ },
+ {
+  "id": 199,
+  "axis": "SP",
+  "polarity": 1,
+  "tier": "reserva",
+  "text": "Valorizo refeições, descanso e pequenos confortos como parte importante do dia."
+ },
+ {
+  "id": 200,
+  "axis": "SP",
+  "polarity": -1,
+  "tier": "reserva",
+  "text": "Ignoro minhas necessidades básicas quando estou ocupado com outras coisas."
+ },
+ {
+  "id": 201,
+  "axis": "SO",
+  "polarity": 1,
+  "tier": "rapido",
+  "text": "Me importa saber qual é o meu lugar no grupo e como sou visto por ele."
+ },
+ {
+  "id": 202,
+  "axis": "SO",
+  "polarity": 1,
+  "tier": "rapido",
+  "text": "Gosto de participar de comunidades, grupos, causas e círculos sociais."
+ },
+ {
+  "id": 203,
+  "axis": "SO",
+  "polarity": 1,
+  "tier": "rapido",
+  "text": "Percebo rápido a dinâmica social: quem lidera, quem está de fora, quem influencia."
+ },
+ {
+  "id": 204,
+  "axis": "SO",
+  "polarity": 1,
+  "tier": "medio",
+  "text": "Me sinto bem quando contribuo com algo maior que eu: equipe, comunidade, movimento."
+ },
+ {
+  "id": 205,
+  "axis": "SO",
+  "polarity": -1,
+  "tier": "medio",
+  "text": "Evito grupos e prefiro não pertencer a nada nem depender de ninguém."
+ },
+ {
+  "id": 206,
+  "axis": "SO",
+  "polarity": 1,
+  "tier": "medio",
+  "text": "Presto atenção em quem conhece quem e gosto de conectar pessoas."
+ },
+ {
+  "id": 207,
+  "axis": "SO",
+  "polarity": 1,
+  "tier": "completo",
+  "text": "Pertencer e ser aceito por um grupo é essencial para mim."
+ },
+ {
+  "id": 208,
+  "axis": "SO",
+  "polarity": 1,
+  "tier": "completo",
+  "text": "Me preocupo com minha reputação e com o que dizem de mim."
+ },
+ {
+  "id": 209,
+  "axis": "SO",
+  "polarity": 1,
+  "tier": "completo",
+  "text": "Gosto de saber o que está acontecendo no meu círculo social."
+ },
+ {
+  "id": 210,
+  "axis": "SO",
+  "polarity": -1,
+  "tier": "completo",
+  "text": "Raramente me interessa o que o grupo pensa ou decide."
+ },
+ {
+  "id": 211,
+  "axis": "SO",
+  "polarity": 1,
+  "tier": "completo",
+  "text": "Me incomoda me sentir excluído de uma roda ou de um evento."
+ },
+ {
+  "id": 212,
+  "axis": "SO",
+  "polarity": 1,
+  "tier": "completo",
+  "text": "Me sinto responsável pelo bem-estar do grupo a que pertenço."
+ },
+ {
+  "id": 213,
+  "axis": "SO",
+  "polarity": 1,
+  "tier": "reserva",
+  "text": "Tenho facilidade para me enturmar e conhecer gente nova."
+ },
+ {
+  "id": 214,
+  "axis": "SO",
+  "polarity": 1,
+  "tier": "reserva",
+  "text": "Valorizo amizades amplas e minha rede de contatos."
+ },
+ {
+  "id": 215,
+  "axis": "SO",
+  "polarity": -1,
+  "tier": "reserva",
+  "text": "Prefiro passar o tempo sozinho a conviver em grupo, e isso nunca me incomoda."
+ },
+ {
+  "id": 216,
+  "axis": "SO",
+  "polarity": 1,
+  "tier": "reserva",
+  "text": "Gosto de ter papéis dentro de grupos: organizar, representar, mediar."
+ },
+ {
+  "id": 217,
+  "axis": "SO",
+  "polarity": 1,
+  "tier": "reserva",
+  "text": "Me interesso por política, causas coletivas e questões da comunidade."
+ },
+ {
+  "id": 218,
+  "axis": "SO",
+  "polarity": 1,
+  "tier": "reserva",
+  "text": "Reparo no status e no prestígio das pessoas e dos grupos."
+ },
+ {
+  "id": 219,
+  "axis": "SO",
+  "polarity": 1,
+  "tier": "reserva",
+  "text": "Gosto de eventos coletivos: festas, encontros, reuniões, celebrações."
+ },
+ {
+  "id": 220,
+  "axis": "SO",
+  "polarity": -1,
+  "tier": "reserva",
+  "text": "Pouco me importa ser aceito ou não por determinada turma."
+ },
+ {
+  "id": 221,
+  "axis": "SX",
+  "polarity": 1,
+  "tier": "rapido",
+  "text": "Busco intensidade e conexão profunda com poucas pessoas, em vez de contato amplo."
+ },
+ {
+  "id": 222,
+  "axis": "SX",
+  "polarity": 1,
+  "tier": "rapido",
+  "text": "Sinto a energia e a química entre as pessoas logo no primeiro contato."
+ },
+ {
+  "id": 223,
+  "axis": "SX",
+  "polarity": 1,
+  "tier": "rapido",
+  "text": "Tenho uma necessidade forte de me fundir com alguém ou com algo que me fascina."
+ },
+ {
+  "id": 224,
+  "axis": "SX",
+  "polarity": 1,
+  "tier": "medio",
+  "text": "Quando algo me interessa, me dedico por inteiro e meu foco se estreita naquela pessoa, tema ou causa."
+ },
+ {
+  "id": 225,
+  "axis": "SX",
+  "polarity": -1,
+  "tier": "medio",
+  "text": "Prefiro relações leves, sem intensidade, e raramente me envolvo a fundo."
+ },
+ {
+  "id": 226,
+  "axis": "SX",
+  "polarity": 1,
+  "tier": "medio",
+  "text": "Reparo em olhares, tom de voz e energia emocional dos outros."
+ },
+ {
+  "id": 227,
+  "axis": "SX",
+  "polarity": 1,
+  "tier": "completo",
+  "text": "As pessoas percebem em mim um magnetismo ou uma intensidade."
+ },
+ {
+  "id": 228,
+  "axis": "SX",
+  "polarity": 1,
+  "tier": "completo",
+  "text": "Conversa superficial me incomoda; prefiro conversas intensas, a dois."
+ },
+ {
+  "id": 229,
+  "axis": "SX",
+  "polarity": 1,
+  "tier": "completo",
+  "text": "Me atraem pessoas que me desafiam, me inspiram ou mexem comigo."
+ },
+ {
+  "id": 230,
+  "axis": "SX",
+  "polarity": -1,
+  "tier": "completo",
+  "text": "Não me atrai intensidade; prefiro uma estabilidade morna."
+ },
+ {
+  "id": 231,
+  "axis": "SX",
+  "polarity": 1,
+  "tier": "completo",
+  "text": "Sinto ciúme ou competição quando alguém importante para mim dá atenção a outra pessoa."
+ },
+ {
+  "id": 232,
+  "axis": "SX",
+  "polarity": 1,
+  "tier": "completo",
+  "text": "Busco experiências que mexam com todos os meus sentidos e emoções."
+ },
+ {
+  "id": 233,
+  "axis": "SX",
+  "polarity": 1,
+  "tier": "reserva",
+  "text": "Quando me envolvo, mergulho de cabeça, sem fazer cálculos."
+ },
+ {
+  "id": 234,
+  "axis": "SX",
+  "polarity": 1,
+  "tier": "reserva",
+  "text": "Preciso sentir que sou especial para alguém e que alguém é especial para mim."
+ },
+ {
+  "id": 235,
+  "axis": "SX",
+  "polarity": -1,
+  "tier": "reserva",
+  "text": "Ficar com várias pessoas em grupo me satisfaz mais que ter uma conexão única."
+ },
+ {
+  "id": 236,
+  "axis": "SX",
+  "polarity": 1,
+  "tier": "reserva",
+  "text": "Vivo tudo com muita paixão e energia."
+ },
+ {
+  "id": 237,
+  "axis": "SX",
+  "polarity": 1,
+  "tier": "reserva",
+  "text": "Prefiro ter uma pessoa ou parceria central a muitas amizades casuais."
+ },
+ {
+  "id": 238,
+  "axis": "SX",
+  "polarity": 1,
+  "tier": "reserva",
+  "text": "A vida só tem graça para mim quando há vibração, desejo e entusiasmo."
+ },
+ {
+  "id": 239,
+  "axis": "SX",
+  "polarity": 1,
+  "tier": "reserva",
+  "text": "Quero compartilhar tudo o que me interessa com quem amo."
+ },
+ {
+  "id": 240,
+  "axis": "SX",
+  "polarity": -1,
+  "tier": "reserva",
+  "text": "Não me sinto movido por desejo ou intensidade em nenhuma relação."
+ }
+]
