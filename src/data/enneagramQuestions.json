@@ -17,7 +17,7 @@
   "id": 3,
   "axis": "T1",
   "polarity": 1,
-  "tier": "rapido",
+  "tier": "medio",
   "text": "Me incomoda entregar algo que poderia estar melhor."
  },
  {
@@ -31,7 +31,7 @@
   "id": 5,
   "axis": "T1",
   "polarity": -1,
-  "tier": "medio",
+  "tier": "rapido",
   "text": "Aceito sem culpa um trabalho “mais ou menos” quando o prazo aperta."
  },
  {
@@ -157,7 +157,7 @@
   "id": 23,
   "axis": "T2",
   "polarity": 1,
-  "tier": "rapido",
+  "tier": "medio",
   "text": "Tenho dificuldade de dizer não quando alguém me pede ajuda."
  },
  {
@@ -171,7 +171,7 @@
   "id": 25,
   "axis": "T2",
   "polarity": -1,
-  "tier": "medio",
+  "tier": "rapido",
   "text": "Ficar dias sem ajudar ninguém não me incomoda."
  },
  {
@@ -179,7 +179,7 @@
   "axis": "T2",
   "polarity": 1,
   "tier": "medio",
-  "text": "Adapto meu jeito à pessoa com quem estou para ser querido por ela."
+  "text": "Adapto meu jeito à pessoa com quem estou para que ela goste de mim."
  },
  {
   "id": 27,
@@ -297,7 +297,7 @@
   "id": 43,
   "axis": "T3",
   "polarity": 1,
-  "tier": "rapido",
+  "tier": "medio",
   "text": "Me adapto ao ambiente e à plateia para causar a melhor impressão possível."
  },
  {
@@ -311,7 +311,7 @@
   "id": 45,
   "axis": "T3",
   "polarity": -1,
-  "tier": "medio",
+  "tier": "rapido",
   "text": "Pouco me importa o que as pessoas pensam das minhas conquistas."
  },
  {
@@ -368,7 +368,7 @@
   "axis": "T3",
   "polarity": 1,
   "tier": "reserva",
-  "text": "Sinto orgulho quando sou reconhecido por aquilo que entrego."
+  "text": "Sinto orgulho quando reconhecem aquilo que entrego."
  },
  {
   "id": 54,
@@ -382,7 +382,7 @@
   "axis": "T3",
   "polarity": -1,
   "tier": "reserva",
-  "text": "Fico satisfeito mesmo quando ninguém fica sabendo do que eu fiz."
+  "text": "Sinto satisfação mesmo quando ninguém fica sabendo do que eu fiz."
  },
  {
   "id": 56,
@@ -437,7 +437,7 @@
   "id": 63,
   "axis": "T4",
   "polarity": 1,
-  "tier": "rapido",
+  "tier": "medio",
   "text": "Emoções intensas, inclusive as tristes, me parecem mais verdadeiras que a leveza."
  },
  {
@@ -451,7 +451,7 @@
   "id": 65,
   "axis": "T4",
   "polarity": -1,
-  "tier": "medio",
+  "tier": "rapido",
   "text": "Raramente me comparo com outras pessoas."
  },
  {
@@ -508,7 +508,7 @@
   "axis": "T4",
   "polarity": 1,
   "tier": "reserva",
-  "text": "Já me afastei de alguém por sentir que não seria compreendido."
+  "text": "Já me afastei de alguém por sentir que essa pessoa não me compreenderia."
  },
  {
   "id": 74,
@@ -550,7 +550,7 @@
   "axis": "T4",
   "polarity": 1,
   "tier": "reserva",
-  "text": "Prefiro ser compreendido a fundo por poucos a ser aceito na superfície por muitos."
+  "text": "Prefiro que poucos me compreendam a fundo a que muitos me aceitem só na superfície."
  },
  {
   "id": 80,
@@ -564,7 +564,7 @@
   "axis": "T5",
   "polarity": 1,
   "tier": "rapido",
-  "text": "Preciso de bastante tempo sozinho para recarregar a energia."
+  "text": "Preciso de bastante tempo a sós para recarregar a energia."
  },
  {
   "id": 82,
@@ -577,8 +577,8 @@
   "id": 83,
   "axis": "T5",
   "polarity": 1,
-  "tier": "rapido",
-  "text": "Me sinto mais seguro quando tenho informação e conhecimento sobre o que está acontecendo."
+  "tier": "medio",
+  "text": "Sinto mais segurança quando tenho informação e conhecimento sobre o que está acontecendo."
  },
  {
   "id": 84,
@@ -591,7 +591,7 @@
   "id": 85,
   "axis": "T5",
   "polarity": -1,
-  "tier": "medio",
+  "tier": "rapido",
   "text": "Compartilho pensamentos e sentimentos pessoais com facilidade, até com quem acabei de conhecer."
  },
  {
@@ -669,7 +669,7 @@
   "axis": "T5",
   "polarity": 1,
   "tier": "reserva",
-  "text": "Prefiro ser visto como competente a ser visto como simpático."
+  "text": "Prefiro transmitir competência a transmitir simpatia."
  },
  {
   "id": 97,
@@ -711,13 +711,13 @@
   "axis": "T6",
   "polarity": 1,
   "tier": "rapido",
-  "text": "Preciso confiar em alguém ou em algo (pessoa, grupo, sistema) para me sentir seguro."
+  "text": "Preciso confiar em alguém ou em algo (pessoa, grupo, sistema) para sentir segurança."
  },
  {
   "id": 103,
   "axis": "T6",
   "polarity": 1,
-  "tier": "rapido",
+  "tier": "medio",
   "text": "Costumo duvidar das intenções das pessoas até ter provas de que são confiáveis."
  },
  {
@@ -731,7 +731,7 @@
   "id": 105,
   "axis": "T6",
   "polarity": -1,
-  "tier": "medio",
+  "tier": "rapido",
   "text": "Raramente me preocupo com o que pode dar errado."
  },
  {
@@ -837,7 +837,7 @@
   "axis": "T6",
   "polarity": -1,
   "tier": "reserva",
-  "text": "Não preciso de garantias para me sentir tranquilo."
+  "text": "Não preciso de garantias para ter tranquilidade."
  },
  {
   "id": 121,
@@ -857,7 +857,7 @@
   "id": 123,
   "axis": "T7",
   "polarity": 1,
-  "tier": "rapido",
+  "tier": "medio",
   "text": "Me entedio fácil com rotina e repetição."
  },
  {
@@ -871,7 +871,7 @@
   "id": 125,
   "axis": "T7",
   "polarity": -1,
-  "tier": "medio",
+  "tier": "rapido",
   "text": "Prefiro um único compromisso longo e estável a muitas possibilidades abertas."
  },
  {
@@ -963,7 +963,7 @@
   "axis": "T7",
   "polarity": 1,
   "tier": "reserva",
-  "text": "Me sinto mal quando percebo que estou limitado ou preso."
+  "text": "Me incomoda perceber que minhas opções estão limitadas ou que estou sem saída."
  },
  {
   "id": 139,
@@ -997,7 +997,7 @@
   "id": 143,
   "axis": "T8",
   "polarity": 1,
-  "tier": "rapido",
+  "tier": "medio",
   "text": "Falo de forma direta e franca, mesmo quando isso incomoda."
  },
  {
@@ -1011,7 +1011,7 @@
   "id": 145,
   "axis": "T8",
   "polarity": -1,
-  "tier": "medio",
+  "tier": "rapido",
   "text": "Evito conflitos e confrontos sempre que posso."
  },
  {
@@ -1137,7 +1137,7 @@
   "id": 163,
   "axis": "T9",
   "polarity": 1,
-  "tier": "rapido",
+  "tier": "medio",
   "text": "Me acomodo em rotinas confortáveis e tenho dificuldade de sair do lugar."
  },
  {
@@ -1151,7 +1151,7 @@
   "id": 165,
   "axis": "T9",
   "polarity": -1,
-  "tier": "medio",
+  "tier": "rapido",
   "text": "Sei com clareza o que eu quero, mesmo quando os outros querem algo diferente."
  },
  {
@@ -1277,7 +1277,7 @@
   "id": 183,
   "axis": "SP",
   "polarity": 1,
-  "tier": "rapido",
+  "tier": "medio",
   "text": "Cuido do meu espaço (casa, local de trabalho) para que seja confortável e seguro."
  },
  {
@@ -1291,7 +1291,7 @@
   "id": 185,
   "axis": "SP",
   "polarity": -1,
-  "tier": "medio",
+  "tier": "rapido",
   "text": "Faz pouca diferença para mim dormir mal, comer mal ou passar frio."
  },
  {
@@ -1355,7 +1355,7 @@
   "axis": "SP",
   "polarity": 1,
   "tier": "reserva",
-  "text": "Dinheiro e recursos me deixam mais calmo e protegido."
+  "text": "Ter dinheiro e recursos me traz calma e sensação de proteção."
  },
  {
   "id": 195,
@@ -1369,7 +1369,7 @@
   "axis": "SP",
   "polarity": 1,
   "tier": "reserva",
-  "text": "Antes de sair, confiro clima, trajeto e logística para ficar tranquilo."
+  "text": "Antes de sair, confiro clima, trajeto e logística para ter tranquilidade."
  },
  {
   "id": 197,
@@ -1383,7 +1383,7 @@
   "axis": "SP",
   "polarity": 1,
   "tier": "reserva",
-  "text": "Me sinto mais seguro quando a rotina e os recursos são previsíveis."
+  "text": "Sinto mais segurança quando a rotina e os recursos são previsíveis."
  },
  {
   "id": 199,
@@ -1397,14 +1397,14 @@
   "axis": "SP",
   "polarity": -1,
   "tier": "reserva",
-  "text": "Ignoro minhas necessidades básicas quando estou ocupado com outras coisas."
+  "text": "Ignoro minhas necessidades básicas quando tenho outras coisas na cabeça."
  },
  {
   "id": 201,
   "axis": "SO",
   "polarity": 1,
   "tier": "rapido",
-  "text": "Me importa saber qual é o meu lugar no grupo e como sou visto por ele."
+  "text": "Me importa saber qual é o meu lugar no grupo e como o grupo me vê."
  },
  {
   "id": 202,
@@ -1417,7 +1417,7 @@
   "id": 203,
   "axis": "SO",
   "polarity": 1,
-  "tier": "rapido",
+  "tier": "medio",
   "text": "Percebo rápido a dinâmica social: quem lidera, quem está de fora, quem influencia."
  },
  {
@@ -1431,7 +1431,7 @@
   "id": 205,
   "axis": "SO",
   "polarity": -1,
-  "tier": "medio",
+  "tier": "rapido",
   "text": "Prefiro não pertencer a grupos nem a comunidades."
  },
  {
@@ -1446,7 +1446,7 @@
   "axis": "SO",
   "polarity": 1,
   "tier": "completo",
-  "text": "Pertencer e ser aceito por um grupo é essencial para mim."
+  "text": "Sentir que um grupo me aceita é essencial para mim."
  },
  {
   "id": 208,
@@ -1474,7 +1474,7 @@
   "axis": "SO",
   "polarity": 1,
   "tier": "completo",
-  "text": "Me incomoda me sentir excluído de uma roda ou de um evento."
+  "text": "Me incomoda ficar de fora de uma roda ou de um evento."
  },
  {
   "id": 212,
@@ -1502,7 +1502,7 @@
   "axis": "SO",
   "polarity": -1,
   "tier": "reserva",
-  "text": "Prefiro passar o tempo sozinho a conviver em grupo."
+  "text": "Prefiro passar o tempo a sós a conviver em grupo."
  },
  {
   "id": 216,
@@ -1537,7 +1537,7 @@
   "axis": "SO",
   "polarity": -1,
   "tier": "reserva",
-  "text": "Pouco me importa ser aceito ou não por determinada turma."
+  "text": "Pouco me importa se determinada turma me aceita ou não."
  },
  {
   "id": 221,
@@ -1557,7 +1557,7 @@
   "id": 223,
   "axis": "SX",
   "polarity": 1,
-  "tier": "rapido",
+  "tier": "medio",
   "text": "Tenho uma necessidade forte de me fundir com alguém ou com algo que me fascina."
  },
  {
@@ -1571,7 +1571,7 @@
   "id": 225,
   "axis": "SX",
   "polarity": -1,
-  "tier": "medio",
+  "tier": "rapido",
   "text": "Raramente me envolvo a fundo com alguém ou com algo."
  },
  {

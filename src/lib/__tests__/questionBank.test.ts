@@ -36,9 +36,12 @@ describe('banco de questões', () => {
     expect(crossAxis).toEqual([]);
   });
 
-  it('limitação conhecida: a modalidade Rápida não tem itens invertidos', () => {
-    // Documentado em docs/REVISAO_ITENS.md. Se alguém mover invertidos para o tier "rapido",
-    // este teste falha de propósito para lembrar de refazer `npm run simulate`.
-    expect(audit.reversedPerModality).toEqual({ rapido: 0, medio: 12, completo: 24 });
+  it('o Rápido tem 1 invertido por eixo; acumulado: Rápido 12, Médio 12, Completo 24', () => {
+    // Documentado em docs/REVISAO_ITENS.md (achado 1, resolvido). Se alguém mexer nos tiers, este teste falha
+    // de propósito para lembrar de refazer `npm run simulate` e conferir os números da Home.
+    expect(audit.reversedPerModality).toEqual({ rapido: 12, medio: 12, completo: 24 });
+    for (const axis of AXIS_ORDER) {
+      expect(bank.filter((q) => q.axis === axis && q.tier === 'rapido' && q.polarity === -1), axis).toHaveLength(1);
+    }
   });
 });

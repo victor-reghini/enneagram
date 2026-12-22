@@ -29,7 +29,10 @@ arquitetura do projeto `temperamentos` (4T): Vite + React + TS + Tailwind, deplo
 | Refinamento adaptativo (itens reserva) | ✅ testado no navegador |
 | Testes automatizados | ✅ 43 |
 | Revisão editorial assistida dos 240 itens (29 reescritos, auditoria `npm run audit`) | ✅ ver `docs/REVISAO_ITENS.md` |
-| Revisão por especialista em Eneagrama/psicometria | ⏳ pendente |
+| Linguagem neutra em gênero (20 itens) e 1 invertido por eixo no Rápido (experimento de simulação) | ✅ ver `docs/REVISAO_ITENS.md` |
+| PDF pelo navegador verificado (2 páginas A4, sem moldura escura, cartões inteiros) | ✅ corrigido `color-scheme` na impressão |
+| Revisão por especialista em Eneagrama/psicometria | ⏳ pendente (sem especialista disponível por ora) |
+| Validação com dados reais | ⏳ pendente (sem amostra disponível por ora) |
 | Quiz 3 modalidades (36/72/144), progresso salvo, atalhos de teclado | ✅ |
 | Resultado + 12 barras agrupadas por centro | ✅ |
 | Cartões Canvas 9:16 e 1:1 | ✅ |

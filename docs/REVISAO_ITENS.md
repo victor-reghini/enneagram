@@ -9,8 +9,9 @@
    outro tipo (validade discriminante), quase-duplicatas e frases longas.
 2. Auditoria automática: `npm run audit` (`src/lib/questionAudit.ts`) e guarda de regressão em
    `src/lib/__tests__/questionBank.test.ts` (6 testes).
-3. Só **texto** foi alterado. Id, eixo, polaridade e modalidade ficaram iguais, então as faixas de precisão da simulação
-   (`npm run simulate`) continuam valendo sem refazer: a simulação nunca lê o texto.
+3. As edições de redação (49 itens) mexeram só no **texto**: id, eixo, polaridade e modalidade ficaram iguais, então a
+   simulação (`npm run simulate`) não é afetada por elas, pois nunca lê o texto. A única mudança estrutural foi a troca de
+   modalidade descrita no achado 1 (feita depois de um experimento de simulação).
 
 > A auditoria lexical é um detector fraco. Ela não pegou, por exemplo, a quase-duplicata T3 #47 × T7 #122, que só a
 > leitura revelou. Por isso a leitura continua sendo a parte principal.
@@ -21,13 +22,13 @@
 | Possíveis perguntas duplas (heurística; a leitura achou mais) | 9 | 0 |
 | Itens com termo absoluto ("nunca", "toda", "em nenhuma situação") | 21 | 16 (mantidos após leitura: o termo faz parte do construto) |
 | Item mais longo | 101 caracteres | 95 |
-| Sobreposições entre eixos corrigidas na leitura | #44, #47, #114, #137, #176, #177 | as que restam estão em "Achados", item 3 |
+| Sobreposições entre eixos corrigidas na leitura | #44, #47, #114, #137, #176, #177 | as que restam estão em "Achados", item 1 |
 | Testes | 37 | 43 |
 
 Mantidos de propósito: pares espelho dentro do mesmo eixo (por exemplo #162 × #165 em T9), que existem para o item invertido, e
 #6 (T1) × #151 (T8), que são opostos intencionais: raiva contida contra raiva aberta.
 
-## O que foi reescrito (29 itens)
+## O que foi reescrito: qualidade da redação (29 itens)
 | Id | Eixo | Antes | Depois | Motivo |
 | --- | --- | --- | --- | --- |
 | 6 | T1 | Seguro minha raiva e ela escapa como irritação contida ou tom de correção. | Costumo segurar minha raiva, e ela aparece como irritação contida. | Pergunta dupla (raiva contida + tom de correção): um só construto. |
@@ -60,31 +61,76 @@ Mantidos de propósito: pares espelho dentro do mesmo eixo (por exemplo #162 × 
 | 231 | SX | Sinto ciúme ou competição quando alguém importante para mim dá atenção a outra pessoa. | Sinto ciúme quando alguém importante para mim dá atenção a outra pessoa. | Pergunta dupla (ciúme ou competição). |
 | 240 | SX (inv.) | Não me sinto movido por desejo ou intensidade em nenhuma relação. | Nas minhas relações, desejo e intensidade têm pouco peso. | Absoluto ("em nenhuma relação"). |
 
+## Linguagem neutra em gênero (20 itens reescritos)
+Cerca de 20 itens estavam no masculino para quem responde ("me sinto seguro", "fico satisfeito", "ser compreendido").
+Reescritos de forma neutra, sem mudar o construto. Ficaram como estão os adjetivos que não dependem do gênero de quem
+responde (epicenos como "responsável", "especial", "indispensável", ou adjetivos de um lugar, como "ambiente seguro").
+
+| Id | Eixo | Antes | Depois |
+| --- | --- | --- | --- |
+| 26 | T2 | Adapto meu jeito à pessoa com quem estou para ser querido por ela. | Adapto meu jeito à pessoa com quem estou para que ela goste de mim. |
+| 53 | T3 | Sinto orgulho quando sou reconhecido por aquilo que entrego. | Sinto orgulho quando reconhecem aquilo que entrego. |
+| 55 | T3 (inv.) | Fico satisfeito mesmo quando ninguém fica sabendo do que eu fiz. | Sinto satisfação mesmo quando ninguém fica sabendo do que eu fiz. |
+| 73 | T4 | Já me afastei de alguém por sentir que não seria compreendido. | Já me afastei de alguém por sentir que essa pessoa não me compreenderia. |
+| 79 | T4 | Prefiro ser compreendido a fundo por poucos a ser aceito na superfície por muitos. | Prefiro que poucos me compreendam a fundo a que muitos me aceitem só na superfície. |
+| 81 | T5 | Preciso de bastante tempo sozinho para recarregar a energia. | Preciso de bastante tempo a sós para recarregar a energia. |
+| 83 | T5 | Me sinto mais seguro quando tenho informação e conhecimento sobre o que está acontecendo. | Sinto mais segurança quando tenho informação e conhecimento sobre o que está acontecendo. |
+| 96 | T5 | Prefiro ser visto como competente a ser visto como simpático. | Prefiro transmitir competência a transmitir simpatia. |
+| 102 | T6 | Preciso confiar em alguém ou em algo (pessoa, grupo, sistema) para me sentir seguro. | Preciso confiar em alguém ou em algo (pessoa, grupo, sistema) para sentir segurança. |
+| 120 | T6 (inv.) | Não preciso de garantias para me sentir tranquilo. | Não preciso de garantias para ter tranquilidade. |
+| 138 | T7 | Me sinto mal quando percebo que estou limitado ou preso. | Me incomoda perceber que minhas opções estão limitadas ou que estou sem saída. |
+| 194 | SP | Dinheiro e recursos me deixam mais calmo e protegido. | Ter dinheiro e recursos me traz calma e sensação de proteção. |
+| 196 | SP | Antes de sair, confiro clima, trajeto e logística para ficar tranquilo. | Antes de sair, confiro clima, trajeto e logística para ter tranquilidade. |
+| 198 | SP | Me sinto mais seguro quando a rotina e os recursos são previsíveis. | Sinto mais segurança quando a rotina e os recursos são previsíveis. |
+| 200 | SP (inv.) | Ignoro minhas necessidades básicas quando estou ocupado com outras coisas. | Ignoro minhas necessidades básicas quando tenho outras coisas na cabeça. |
+| 201 | SO | Me importa saber qual é o meu lugar no grupo e como sou visto por ele. | Me importa saber qual é o meu lugar no grupo e como o grupo me vê. |
+| 207 | SO | Pertencer e ser aceito por um grupo é essencial para mim. | Sentir que um grupo me aceita é essencial para mim. |
+| 211 | SO | Me incomoda me sentir excluído de uma roda ou de um evento. | Me incomoda ficar de fora de uma roda ou de um evento. |
+| 215 | SO (inv.) | Prefiro passar o tempo sozinho a conviver em grupo. | Prefiro passar o tempo a sós a conviver em grupo. |
+| 220 | SO (inv.) | Pouco me importa ser aceito ou não por determinada turma. | Pouco me importa se determinada turma me aceita ou não. |
+
+## Invertidos na modalidade Rápida (decidido, estrutural)
+**Problema:** a modalidade Rápida (36 itens) não tinha nenhum item invertido. Os invertidos ficam nas posições 5, 10, 15 e 20
+de cada eixo, e as posições 1 a 3 formam o Rápido. O README afirmava que os invertidos controlam a tendência a concordar
+com tudo, o que só valia para Médio e Completo.
+
+**Experimento** (`scripts/experiment-rapido-reversed.ts`, 6000 respondentes sintéticos, mesma semente): trocar, em cada eixo,
+o item da posição 3 (positivo) pelo da posição 5 (invertido) no Rápido. Médio e Completo não mudam, pois os conjuntos
+acumulados são os mesmos.
+
+| Tendência a concordar (σ) | Tipo exato A → B | Dois mais prováveis A → B | Instinto dominante A → B |
+| --- | --- | --- | --- |
+| 0,4 | 41,6 → 42,0% | 64,2 → 65,3% | 74,7 → 74,9% |
+| 0,8 | 40,8 → 42,0% | 62,9 → 64,1% | 73,7 → 75,2% |
+| 1,2 | 40,0 → 39,8% | 60,1 → 61,4% | 72,0 → 73,7% |
+
+A = antes (0 invertidos), B = depois (1 invertido por eixo). A diferença está dentro do ruído da simulação, com leve ganho
+na maioria das células: no modelo, itens invertidos têm a mesma informação, e a troca não custa precisão.
+
+**Decisão:** aplicada. Trocas feitas: #3, #23, #43, #63, #83, #103, #123, #143, #163, #183, #203 e #223 passam de Rápido
+para Médio, e #5, #25, #45, #65, #85, #105, #125, #145, #165, #185, #205 e #225 (invertidos) passam de Médio para Rápido.
+Efeito nos números: Rápido foi de 41,9% / 64,7% para 42,4% / 66,0% (tipo exato / dois mais prováveis). A Home e o README
+foram ajustados (dois mais prováveis 65 → 66%, com refinamento ~59 → ~60%).
+
+**Limite do modelo:** itens invertidos são mais difíceis de ler na vida real (efeito de redação negativa), e a simulação não
+captura isso. O ganho real é conceitual (escala balanceada em todas as modalidades) e possibilita detectar respostas "concordo
+em tudo" no futuro; hoje o app ainda não mostra esse alerta.
+
 ## Achados que **não** foram alterados (decisão sua ou de um especialista)
-1. **A modalidade Rápida (36 itens) não tem nenhum item invertido.** Os invertidos ficam nas posições 5, 10, 15 e 20 de
-   cada eixo (Médio tem 12; Completo, 24). Efeito no resultado: pequeno, porque a tendência a concordar com tudo desloca
-   todos os eixos juntos e o tipo é o maior valor, então a ordem quase não muda. Mas sem invertidos não dá para detectar
-   quem respondeu "concordo" em tudo. O README diz que os invertidos "controlam a tendência a concordar"; isso vale para
-   Médio e Completo, não para Rápido. Para corrigir é preciso mover itens de modalidade, o que muda a simulação: refazer
-   `npm run simulate` e os números da Home. Um teste (`questionBank.test.ts`) trava essa mudança de propósito.
-2. **Linguagem marcada por gênero.** Cerca de 20 itens usam formas no masculino para quem responde ("me sinto seguro",
-   "fico inquieto", "me sinto compreendido": #26, 53, 55, 73, 79, 81, 83, 96, 102, 120, 138, 183, 188, 194, 196, 198,
-   200, 201, 207, 211, 220). Opções: reescrever de forma neutra ("sinto segurança quando…") ou perguntar o tratamento
-   preferido no início do teste. Não mexi porque muda o tom de muitos itens de uma vez.
-3. **Sobreposição natural entre tipos vizinhos** que não dá para eliminar sem empobrecer o construto: T2 × T3 (reconhecimento:
+1. **Sobreposição natural entre tipos vizinhos** que não dá para eliminar sem empobrecer o construto: T2 × T3 (reconhecimento:
    #24, #36, #53), T2 × T9 (anular-se: #27, #162, #172) e T1 × T6 (regras: #9, #114). São o motivo de o tipo exato ficar
    em ~42–62% na simulação: o motor soma tudo e confia na diferença entre eixos.
-4. **SX e "poucas pessoas".** Os itens #228, #235 e #237 ainda ligam instinto sexual a relações a dois ou a uma pessoa
+2. **SX e "poucas pessoas".** Os itens #228, #235 e #237 ainda ligam instinto sexual a relações a dois ou a uma pessoa
    central. É uma leitura comum do subtipo, mas confunde SX com introversão (T4/T5). Vale decidir com um especialista
    se isso é desejado.
-5. **Pares de dupla ideia que são o próprio construto**, mantidos: #107 e #108 (T6: questionar e buscar autoridade;
+3. **Pares de dupla ideia que são o próprio construto**, mantidos: #107 e #108 (T6: questionar e buscar autoridade;
    confiar e desconfiar) e #85 (T5: pensamentos e sentimentos pessoais).
-6. **Originalidade.** Os itens foram escritos para este projeto e não reproduzem o RHETI. Não comparei com nenhuma lista
+4. **Originalidade.** Os itens foram escritos para este projeto e não reproduzem o RHETI. Não comparei com nenhuma lista
    protegida; uma checagem editorial contra instrumentos publicados continua pendente.
-7. **Sem dados reais.** Nenhuma propriedade empírica (consistência interna, discriminação por item, estrutura fatorial)
+5. **Sem dados reais.** Nenhuma propriedade empírica (consistência interna, discriminação por item, estrutura fatorial)
    pôde ser medida. É o que a coleta com pessoas deve responder.
 
 ## Próximos passos sugeridos
-- Revisão por especialista dos 29 textos novos e dos achados 1 a 4.
-- Decidir sobre a linguagem neutra em gênero.
+- Revisão por especialista dos 49 textos reescritos e dos achados 1 a 2.
+- Mostrar um alerta de "respostas muito uniformes" (agora possível em todas as modalidades).
 - Coleta piloto (50 a 100 pessoas) para medir alfa de Cronbach por eixo, correlação item-total e itens que "vazam" para outros eixos.

@@ -82,7 +82,7 @@ export const MODALITIES: Record<
     questions: 36,
     time: '5–6 min',
     precision: 42,
-    precisionTop2: 65,
+    precisionTop2: 66,
     blurb: 'Triagem inicial: uma boa primeira hipótese do seu tipo.',
   },
   medio: {

@@ -32,7 +32,7 @@ Para testar o celular na mesma rede: `npm run dev -- --host`.
 
 ### Motor psicométrico (`src/lib/psychometrics.ts`)
 - 12 eixos independentes: `T1…T9` + `SP, SO, SX`. Likert de 5 pontos (-2…+2) → 0–100% por eixo.
-- Itens invertidos (4 de cada 20 por eixo) controlam a tendência a concordar com tudo. **Atenção:** a modalidade Rápida não tem nenhum invertido (ver `docs/REVISAO_ITENS.md`).
+- Itens invertidos (4 de cada 20 por eixo) controlam a tendência a concordar com tudo. Todas as modalidades têm ao menos 1 invertido por eixo (no Rápido, o item da posição 5; ver `docs/REVISAO_ITENS.md`).
 - **Tipo principal** = maior pontuação · **Asa** = maior vizinho no anel módulo 9 (empate → sem asa) ·
   **Tri-tipo** = maior de cada centro, ordenado · **Instinto cego** = menor instinto · Badge `4w5 SX/SP`.
 - Perfil é marcado como **pouco nítido** quando 1º e 2º tipos ficam a < 5 pontos.
@@ -75,7 +75,7 @@ motor recupera o perfil latente. Resultado (4000 por célula, semente fixa):
 
 | Modalidade | Tipo exato | Entre os 2 mais prováveis | Com refinamento (tipo exato) |
 | --- | --- | --- | --- |
-| Rápido (36) | ~42% | ~65% | ~59% |
+| Rápido (36) | ~42% | ~66% | ~60% |
 | Médio (72) | ~52% | ~74% | ~65% |
 | Completo (144) | ~62% | ~84% | ~70% |
 

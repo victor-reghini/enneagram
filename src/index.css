@@ -60,6 +60,10 @@
   @page {
     margin: 14mm;
   }
+  html {
+    /* Sem isto o Chrome pinta a margem da página com o canvas escuro (#121212) do color-scheme: dark. */
+    color-scheme: light !important;
+  }
   html,
   body {
     background: #fff !important;
