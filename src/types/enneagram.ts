@@ -34,6 +34,8 @@ export interface StoredResult {
   s: number[];
   /** Nº de afirmativas respondidas em cada eixo (mesma ordem). Permite combinar com um refinamento. */
   c: number[];
+  /** Alerta de qualidade das respostas (máscara de bits, ver lib/quality.ts). Ausente = sem alerta. */
+  q?: number;
   /** assinatura de integridade (ver lib/validation.ts). */
   sig: string;
 }

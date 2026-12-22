@@ -18,8 +18,14 @@ vi.mock('@neondatabase/serverless', () => ({
 import { buildResult, questionsFor } from '../../../src/lib/psychometrics';
 import { handler } from '../results';
 
-const answers = Object.fromEntries(questionsFor('rapido').map((q) => [String(q.id), (q.axis === 'T4' ? 2 * q.polarity : -2 * q.polarity) as LikertValue]));
+// Respondente realista (T4 alto, demais eixos variados): sem alerta de qualidade, como os resultados anteriores ao alerta.
+const LOW = [-2, -1, 0, -1];
+const answers = Object.fromEntries(
+  questionsFor('rapido').map((q, i) => [String(q.id), ((q.axis === 'T4' ? 2 : LOW[i % 4]) * q.polarity) as LikertValue]),
+);
 const result = buildResult('rapido', answers, 1_700_000_000_000);
+// "Concordo" em tudo: gera o marcador q (alerta de qualidade).
+const flagged = buildResult('rapido', Object.fromEntries(questionsFor('rapido').map((q) => [String(q.id), 2 as LikertValue])), 1_700_000_000_001);
 const post = (body: unknown) => handler({ httpMethod: 'POST', body: typeof body === 'string' ? body : JSON.stringify(body) });
 const get = (id: string) => handler({ httpMethod: 'GET', body: null, queryStringParameters: { id } });
 const json = (r: { body: string }) => JSON.parse(r.body);
@@ -69,6 +75,17 @@ describe('POST /api/results', () => {
     await post(result);
     const canonical = `${result.id}|${result.t}|${result.m}|${result.n}|${result.s.join(',')}|${result.c.join(',')}`;
     expect(db.calls[0].values[2]).toBe(createHmac('sha256', 'segredo-de-teste').update(canonical).digest('hex'));
+  });
+
+  it('resultado com alerta de qualidade: q entra no HMAC; sem q o texto canônico não muda', async () => {
+    expect(result.q).toBeUndefined();
+    expect(flagged.q).toBe(3);
+    process.env.RESULT_SIGNING_SECRET = 'segredo-de-teste';
+    db.rows = [{ id: flagged.id }];
+    await post(flagged);
+    const canonical = `${flagged.id}|${flagged.t}|${flagged.m}|${flagged.n}|${flagged.s.join(',')}|${flagged.c.join(',')}|q3`;
+    expect(db.calls[0].values[2]).toBe(createHmac('sha256', 'segredo-de-teste').update(canonical).digest('hex'));
+    expect(JSON.parse(db.calls[0].values[1] as string).q).toBe(3);
   });
 
   it('id já existente: não sobrescreve', async () => {

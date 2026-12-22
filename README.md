@@ -10,8 +10,9 @@ Stack: Vite + React 19 + TypeScript + Tailwind 3 · Netlify (Functions + Edge Fu
 ```bash
 npm install
 npm run dev        # http://localhost:5173 (inclui /api/results, sem precisar do Netlify CLI)
-npm test           # 43 testes (motor, simulação, banco de questões, Function /api/results)
+npm test           # 54 testes (motor, simulação, banco de questões, alerta de qualidade, Function /api/results)
 npm run audit      # auditoria heurística do banco de 240 itens (ver docs/REVISAO_ITENS.md)
+npm run calibrate  # falso alarme x detecção do alerta de qualidade das respostas
 npm run simulate   # recalcula as faixas de precisão (Monte Carlo)
 npm run db:migrate # aplica docs/neon.sql no Neon (precisa de DATABASE_URL)
 npm run og         # regenera public/og-image.png a partir de scripts/og-image.html (usa o Chrome do Mac)
@@ -40,6 +41,21 @@ Para testar o celular na mesma rede: `npm run dev -- --host`.
   mais prováveis e dos vizinhos do tipo principal. Gera um **novo** resultado (novo id; o link já compartilhado nunca é sobrescrito).
 - Modalidades (cumulativas): Rápido 36 (3/eixo) ⊂ Médio 72 (6/eixo) ⊂ Completo 144 (12/eixo). O banco tem **240** itens
   (`src/data/enneagramQuestions.json`); os 96 excedentes (`tier: "reserva"`) ficam para rotação/validação futura.
+
+### Alerta de qualidade das respostas (`src/lib/quality.ts`)
+No fim do quiz o app procura respostas "no automático" e, se achar, mostra um aviso no resultado (nunca bloqueia):
+- **Uniforme:** uma mesma opção em ≥ 60% das afirmativas (por exemplo "concordo" em tudo ou tudo "neutro").
+- **Contraditório:** no mesmo eixo, concordar (ou discordar) ao mesmo tempo da afirmativa e da sua versão invertida.
+O resultado guarda só um marcador `q` (máscara de bits, opcional). Ele entra na assinatura de integridade e no HMAC do servidor
+só quando existe, então resultados antigos continuam válidos. O refinamento herda o alerta do teste original.
+
+Calibração (`npm run calibrate`, respondentes simulados): falso alarme **< 1%** em respondentes que seguem o modelo, em todas as modalidades
+(inclusive nas respostas do refinamento); detecção de **100%** de quem concorda com tudo, discorda de tudo ou responde sempre "neutro".
+Limites honestos:
+- Quem responde **ao acaso** quase não é detectado (0 a 1%): respostas aleatórias não geram contradição sistemática.
+- Quem tem uma tendência forte a concordar (σ=0,8 no modelo) recebe o alerta em ~10% dos casos. É esperado, pois essas pessoas de fato
+  concordam com afirmativas opostas e o resultado delas é menos confiável.
+- Os limites foram ajustados no mesmo modelo simulado usado para a precisão; com pessoas reais as taxas serão diferentes.
 
 ### Segurança e integridade
 - `netlify.toml`: CSP restrita a `'self'` (+ `js.stripe.com`, reservado), `X-Frame-Options: DENY`, `nosniff`, HSTS.

@@ -27,7 +27,8 @@ arquitetura do projeto `temperamentos` (4T): Vite + React + TS + Tailwind, deplo
 | Motor: tipo, asa (anel mód. 9), tri-tipo, instinto cego | ✅ |
 | Simulação de precisão + testes de consistência | ✅ |
 | Refinamento adaptativo (itens reserva) | ✅ testado no navegador |
-| Testes automatizados | ✅ 43 |
+| Testes automatizados | ✅ 54 |
+| Alerta de respostas muito uniformes/contraditórias (calibrado por simulação, testado no navegador) | ✅ ver README |
 | Revisão editorial assistida dos 240 itens (29 reescritos, auditoria `npm run audit`) | ✅ ver `docs/REVISAO_ITENS.md` |
 | Linguagem neutra em gênero (20 itens) e 1 invertido por eixo no Rápido (experimento de simulação) | ✅ ver `docs/REVISAO_ITENS.md` |
 | PDF pelo navegador verificado (2 páginas A4, sem moldura escura, cartões inteiros) | ✅ corrigido `color-scheme` na impressão |

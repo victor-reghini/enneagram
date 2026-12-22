@@ -49,7 +49,7 @@ export function mulberry32(seed: number): () => number {
   };
 }
 
-function gauss(rand: () => number): number {
+export function gauss(rand: () => number): number {
   const u = Math.max(rand(), 1e-12);
   return Math.sqrt(-2 * Math.log(u)) * Math.cos(2 * Math.PI * rand());
 }
@@ -85,7 +85,7 @@ export function drawProfile(rand: () => number, p: Params): TrueProfile {
   return { theta, truth: analyze(theta) };
 }
 
-const clampLikert = (x: number) => Math.max(-2, Math.min(2, Math.round(x))) as LikertValue;
+export const clampLikert = (x: number) => Math.max(-2, Math.min(2, Math.round(x))) as LikertValue;
 
 export interface Metrics {
   /** Tipo principal correto. */

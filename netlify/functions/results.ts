@@ -39,8 +39,9 @@ function hmac(canonical: string): string | null {
   return secret ? createHmac('sha256', secret).update(canonical).digest('hex') : null;
 }
 
-const canonicalOf = (r: { id: string; t: number; m: string; n: number; s: number[]; c: number[] }) =>
-  `${r.id}|${r.t}|${r.m}|${r.n}|${r.s.join(',')}|${r.c.join(',')}`;
+// `q` só entra quando existe: linhas gravadas antes do alerta de qualidade mantêm o mesmo HMAC.
+const canonicalOf = (r: { id: string; t: number; m: string; n: number; s: number[]; c: number[]; q?: number }) =>
+  `${r.id}|${r.t}|${r.m}|${r.n}|${r.s.join(',')}|${r.c.join(',')}${r.q ? `|q${r.q}` : ''}`;
 
 function safeEqual(a: string, b: string): boolean {
   const ba = Buffer.from(a);

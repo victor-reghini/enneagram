@@ -13,6 +13,7 @@ import type {
   TypeNumber,
 } from '../types/enneagram';
 import { signResult } from './validation';
+import { responseQuality } from './quality';
 
 export const QUESTION_BANK = questionsJson as Question[];
 
@@ -153,6 +154,7 @@ export function buildResult(
   const questions = questionsFor(modality);
   const scores = computeScores(answers, questions);
   const answered = questions.filter((q) => answers[String(q.id)] !== undefined).length;
+  const flags = responseQuality(answers, questions).flags;
   const base = {
     v: 1 as const,
     id: generateId(),
@@ -161,6 +163,7 @@ export function buildResult(
     n: answered,
     s: vectorFromScores(scores),
     c: AXIS_ORDER.map((a) => itemCounts(answers, questions)[a]),
+    ...(flags ? { q: flags } : {}),
   };
   return { ...base, sig: signResult(base) };
 }
@@ -199,7 +202,9 @@ export function refineResult(
     c.push(n0 + n1);
     s.push(n0 + n1 === 0 ? 50 : Math.round((pts / (4 * (n0 + n1))) * 100));
   });
-  const base = { v: 1 as const, id: generateId(), t: now, m: prev.m, n: c.reduce((x, y) => x + y, 0), s, c };
+  // O alerta se mantém: continua valendo o do teste original, somado ao das respostas do refinamento.
+  const flags = (prev.q ?? 0) | responseQuality(extraAnswers, extraQuestions).flags;
+  const base = { v: 1 as const, id: generateId(), t: now, m: prev.m, n: c.reduce((x, y) => x + y, 0), s, c, ...(flags ? { q: flags } : {}) };
   return { ...base, sig: signResult(base) };
 }
 

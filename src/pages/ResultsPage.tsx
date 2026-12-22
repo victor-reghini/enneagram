@@ -6,6 +6,7 @@ import { INSTINCT_CONTENT, TYPE_CONTENT } from '../data/typeContent';
 import { downloadCard, renderCard } from '../lib/canvasExporter';
 import { isAdvancedReportUnlocked, isDemoMode } from '../lib/premium';
 import { analyze, refinementQuestions, scoresFromVector } from '../lib/psychometrics';
+import { QUALITY_FLAG, hasQualityFlag } from '../lib/quality';
 import { compareUrl, copyText, resultUrl, whatsappHref, whatsappText } from '../lib/share';
 import { getLatestResult, resolveResult } from '../lib/storage';
 import { useSeo } from '../lib/useSeo';
@@ -123,6 +124,7 @@ function ResultView({ result, remote }: { result: StoredResult; remote: boolean 
           <Chip label="Instinto cego" value={`${analysis.blindInstinct} · ${INSTINCT_META[analysis.blindInstinct].label}`} />
         </div>
 
+        <QualityAlert result={result} isMine={isMine} />
         <Notes analysis={analysis} result={result} />
         {isMine && !refined && (
           <div className="no-print mt-4 flex flex-wrap items-center gap-3 rounded-xl border border-racional/30 bg-racional/5 p-4">
@@ -196,6 +198,33 @@ function ResultView({ result, remote }: { result: StoredResult; remote: boolean 
           )}
         </div>
       </section>
+    </div>
+  );
+}
+
+/** Aviso quando as respostas parecem "no automático". Nunca bloqueia: o resultado continua visível. */
+function QualityAlert({ result, isMine }: { result: StoredResult; isMine: boolean }) {
+  const uniform = hasQualityFlag(result.q, QUALITY_FLAG.UNIFORM);
+  const contradictory = hasQualityFlag(result.q, QUALITY_FLAG.CONTRADICTORY);
+  if (!uniform && !contradictory) return null;
+  return (
+    <div role="alert" className="mt-6 rounded-xl border border-instintivo/50 bg-instintivo/10 p-4 text-sm text-ink">
+      <p className="font-semibold text-white">Este resultado pode estar pouco confiável</p>
+      <ul className="mt-2 list-disc space-y-1 pl-5">
+        {uniform && <li>As respostas foram muito parecidas entre si: uma mesma opção apareceu em mais de 60% das afirmativas.</li>}
+        {contradictory && (
+          <li>Em vários eixos houve concordância (ou discordância) ao mesmo tempo com afirmativas opostas.</li>
+        )}
+      </ul>
+      <p className="mt-2 text-mute">
+        Isso costuma acontecer com pressa, cansaço ou o hábito de concordar com tudo. É só um aviso: o resultado abaixo continua disponível.
+        {isMine ? ' Se quiser, refaça com calma.' : ''}
+      </p>
+      {isMine && (
+        <Link to={`/quiz?m=${result.m}`} className="btn-ghost no-print mt-3">
+          Refazer o teste
+        </Link>
+      )}
     </div>
   );
 }

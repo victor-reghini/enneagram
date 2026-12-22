@@ -20,6 +20,7 @@ const unsignedShape = {
   n: z.number().int().min(1).max(240),
   s: z.array(z.number().int().min(0).max(100)).length(12),
   c: z.array(z.number().int().min(0).max(20)).length(12),
+  q: z.number().int().min(1).max(3).optional(),
 };
 
 export const StoredResultSchema = z.object({ ...unsignedShape, sig: z.string().regex(/^[0-9a-f]{16}$/) });
@@ -37,7 +38,9 @@ type Unsigned = Omit<StoredResult, 'sig'>;
 const PUBLIC_SALT = 'enneaaxes/v1';
 
 export function signResult(r: Unsigned): string {
-  return sha256Hex(`${PUBLIC_SALT}|${r.v}|${r.id}|${r.t}|${r.m}|${r.n}|${r.s.join(',')}|${r.c.join(',')}`).slice(0, 16);
+  // `q` só entra na assinatura quando existe: resultados antigos (sem q) continuam válidos.
+  const quality = r.q ? `|q${r.q}` : '';
+  return sha256Hex(`${PUBLIC_SALT}|${r.v}|${r.id}|${r.t}|${r.m}|${r.n}|${r.s.join(',')}|${r.c.join(',')}${quality}`).slice(0, 16);
 }
 
 export function isSignatureValid(r: StoredResult): boolean {
